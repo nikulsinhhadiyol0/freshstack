@@ -1,0 +1,38 @@
+name: Update Jobs (11 AM & 7 PM IST)
+
+on:
+  schedule:
+    - cron: "30 5 * * *"   # 11:00 AM IST
+    - cron: "30 13 * * *"  # 7:00 PM IST
+  workflow_dispatch:       # Lets you trigger a test run manually
+
+permissions:
+  contents: write
+
+jobs:
+  scrape-and-commit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Fetch latest jobs
+        run: python update_jobs.py
+
+      - name: Commit updated jobs.json
+        run: |
+          if git diff --quiet jobs.json 2>/dev/null && [ -f jobs.json ]; then
+            echo "No changes to jobs.json"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add jobs.json
+          git diff --cached --quiet || git commit -m "chore: update jobs list (IST schedule)"
+          git push

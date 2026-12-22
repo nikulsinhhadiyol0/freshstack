@@ -1,0 +1,1301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FreshStack — Early Tech Jobs in India (Updated 11 AM & 7 PM IST)</title>
+  <meta name="description" content="Curated tech job openings across languages, roles, and Indian cities plus remote. Updated twice daily at 11:00 AM and 7:00 PM IST." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f6f8fb;
+      --surface: #ffffff;
+      --surface-soft: #f0f4f9;
+      --border: #dfe5ee;
+      --border-strong: #c8d2e0;
+      --text: #111827;
+      --text-muted: #526071;
+      --text-subtle: #6b7888;
+      --accent: #2563eb;
+      --accent-hover: #1d4ed8;
+      --accent-soft: #eff6ff;
+      --accent-border: #bfdbfe;
+      --banner-bg: #fff8eb;
+      --banner-border: #f6d58e;
+      --banner-text: #7c4a03;
+      --today-bg: #ecfdf5;
+      --today-text: #065f46;
+      --today-border: #a7f3d0;
+      --recent-bg: #eff6ff;
+      --recent-text: #1e40af;
+      --recent-border: #bfdbfe;
+      --older-bg: #f3f4f6;
+      --older-text: #4b5563;
+      --older-border: #e5e7eb;
+      --remote-bg: #f5f3ff;
+      --remote-text: #5b21b6;
+      --remote-border: #ddd6fe;
+      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.04);
+      --shadow-md: 0 10px 25px rgba(15, 23, 42, 0.08);
+      --radius: 14px;
+    }
+
+    [data-theme="dark"] {
+      --bg: #0b1120;
+      --surface: #111a2e;
+      --surface-soft: #17223a;
+      --border: #22304d;
+      --border-strong: #32456b;
+      --text: #f1f5f9;
+      --text-muted: #a6b4ca;
+      --text-subtle: #8293ae;
+      --accent: #3b82f6;
+      --accent-hover: #60a5fa;
+      --accent-soft: rgba(59, 130, 246, 0.14);
+      --accent-border: rgba(96, 165, 250, 0.35);
+      --banner-bg: rgba(245, 158, 11, 0.12);
+      --banner-border: rgba(245, 158, 11, 0.35);
+      --banner-text: #fcd34d;
+      --today-bg: rgba(16, 185, 129, 0.14);
+      --today-text: #6ee7b7;
+      --today-border: rgba(16, 185, 129, 0.32);
+      --recent-bg: rgba(59, 130, 246, 0.14);
+      --recent-text: #93c5fd;
+      --recent-border: rgba(59, 130, 246, 0.32);
+      --older-bg: #1b2740;
+      --older-text: #9fb0c8;
+      --older-border: #2b3c5e;
+      --remote-bg: rgba(139, 92, 246, 0.16);
+      --remote-text: #c4b5fd;
+      --remote-border: rgba(139, 92, 246, 0.35);
+      --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.25);
+      --shadow-md: 0 12px 28px rgba(0, 0, 0, 0.45);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Header */
+    .site-header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 40;
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 14px 0;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .brand-mark {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, #2563eb, #0ea5e9);
+      display: grid;
+      place-items: center;
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 16px;
+      flex-shrink: 0;
+    }
+
+    .brand-text h1 {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+    }
+
+    .brand-text p {
+      margin: 0;
+      font-size: 12px;
+      color: var(--text-subtle);
+    }
+
+    .theme-btn {
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+      color: var(--text);
+      border-radius: 9px;
+      padding: 8px 12px;
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+
+    .theme-btn:hover {
+      border-color: var(--border-strong);
+    }
+
+    /* Update Schedule Notice Banner */
+    .notice-banner {
+      margin: 20px 0 18px;
+      padding: 14px 18px;
+      border-radius: var(--radius);
+      background: var(--banner-bg);
+      border: 1px solid var(--banner-border);
+      color: var(--banner-text);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .notice-main {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .pulse-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: #d97706;
+      box-shadow: 0 0 0 4px rgba(217, 119, 6, 0.2);
+      flex-shrink: 0;
+    }
+
+    .notice-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      font-size: 13px;
+      font-weight: 500;
+      opacity: 0.95;
+    }
+
+    .preview-banner {
+      display: none;
+      margin: -6px 0 16px;
+      padding: 10px 14px;
+      border-radius: 10px;
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 500;
+    }
+
+    /* Filters Card */
+    .filters-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 18px;
+    }
+
+    .filters-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 1.25fr 1fr;
+      gap: 14px;
+    }
+
+    .filter-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      position: relative;
+    }
+
+    .filter-group label {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .input,
+    .select,
+    .multi-trigger {
+      width: 100%;
+      height: 44px;
+      padding: 0 13px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: var(--surface);
+      color: var(--text);
+      font: inherit;
+      font-size: 14px;
+      outline: none;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .input:focus,
+    .select:focus,
+    .multi-trigger:focus-visible,
+    .multi-trigger[aria-expanded="true"] {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px var(--accent-soft);
+    }
+
+    .multi-trigger {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      cursor: pointer;
+      text-align: left;
+    }
+
+    .multi-trigger span {
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .multi-panel {
+      position: absolute;
+      top: calc(100% + 6px);
+      left: 0;
+      right: 0;
+      min-width: 310px;
+      max-height: 360px;
+      overflow-y: auto;
+      background: var(--surface);
+      border: 1px solid var(--border-strong);
+      border-radius: 12px;
+      box-shadow: var(--shadow-md);
+      padding: 12px;
+      z-index: 50;
+      display: none;
+    }
+
+    .multi-panel.open {
+      display: block;
+    }
+
+    .panel-section-title {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--text-subtle);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin: 8px 0 6px;
+    }
+
+    .panel-section-title:first-child {
+      margin-top: 2px;
+    }
+
+    .checkbox-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 4px 8px;
+    }
+
+    .stack-option {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 8px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 13px;
+      color: var(--text);
+      user-select: none;
+    }
+
+    .stack-option:hover {
+      background: var(--surface-soft);
+    }
+
+    .stack-option input {
+      accent-color: var(--accent);
+      width: 15px;
+      height: 15px;
+      margin: 0;
+      cursor: pointer;
+    }
+
+    .panel-actions {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+    }
+
+    .btn-link {
+      background: none;
+      border: none;
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      padding: 4px 6px;
+    }
+
+    .btn-link:hover {
+      text-decoration: underline;
+    }
+
+    /* Active filter chips */
+    .active-chips {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .active-chips:empty {
+      display: none;
+    }
+
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 500;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid var(--accent-border);
+    }
+
+    .chip button {
+      border: none;
+      background: none;
+      color: inherit;
+      cursor: pointer;
+      font-size: 14px;
+      line-height: 1;
+      padding: 0;
+    }
+
+    /* Toolbar above grid */
+    .results-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+
+    .results-bar strong {
+      color: var(--text);
+    }
+
+    .sort-wrap {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+    }
+
+    .sort-select {
+      height: 36px;
+      padding: 0 10px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font: inherit;
+      font-size: 13px;
+    }
+
+    /* Jobs Grid */
+    .jobs-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+      gap: 16px;
+    }
+
+    .job-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.14s ease, border-color 0.14s ease, box-shadow 0.14s ease;
+    }
+
+    .job-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--border-strong);
+      box-shadow: var(--shadow-md);
+    }
+
+    .card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .date-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+    }
+
+    .date-badge.today {
+      background: var(--today-bg);
+      color: var(--today-text);
+      border-color: var(--today-border);
+    }
+
+    .date-badge.recent {
+      background: var(--recent-bg);
+      color: var(--recent-text);
+      border-color: var(--recent-border);
+    }
+
+    .date-badge.older {
+      background: var(--older-bg);
+      color: var(--older-text);
+      border-color: var(--older-border);
+    }
+
+    .source-badge {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 3px 8px;
+      border-radius: 6px;
+      background: var(--surface-soft);
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
+    .job-title {
+      margin: 0;
+      font-size: 16.5px;
+      font-weight: 700;
+      line-height: 1.35;
+      color: var(--text);
+    }
+
+    .job-company {
+      margin: 2px 0 0;
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+
+    .job-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px 14px;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .remote-pill {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--remote-bg);
+      color: var(--remote-text);
+      border: 1px solid var(--remote-border);
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .tag {
+      font-size: 12px;
+      font-weight: 500;
+      padding: 3px 9px;
+      border-radius: 7px;
+      background: var(--surface-soft);
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+    }
+
+    .card-footer {
+      margin-top: auto;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .posted-exact {
+      font-size: 12px;
+      color: var(--text-subtle);
+    }
+
+    .posted-exact strong {
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .apply-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 8px 15px;
+      border-radius: 9px;
+      background: var(--accent);
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      white-space: nowrap;
+      transition: background 0.15s ease;
+    }
+
+    .apply-btn:hover {
+      background: var(--accent-hover);
+    }
+
+    /* Empty & Load More */
+    .empty-state {
+      grid-column: 1 / -1;
+      text-align: center;
+      padding: 52px 20px;
+      background: var(--surface);
+      border: 1px dashed var(--border-strong);
+      border-radius: var(--radius);
+      color: var(--text-muted);
+    }
+
+    .empty-state h3 {
+      margin: 0 0 6px;
+      color: var(--text);
+    }
+
+    .load-more-wrap {
+      display: flex;
+      justify-content: center;
+      margin: 26px 0 10px;
+    }
+
+    .load-more-btn {
+      padding: 11px 22px;
+      border-radius: 10px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--text);
+      font: inherit;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .load-more-btn:hover {
+      background: var(--surface-soft);
+    }
+
+    /* Footer */
+    footer {
+      margin-top: 38px;
+      padding: 22px 0 36px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--text-subtle);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    @media (max-width: 860px) {
+      .filters-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .multi-panel {
+        min-width: 100%;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .checkbox-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .jobs-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="./" class="brand">
+        <div class="brand-mark">FS</div>
+        <div class="brand-text">
+          <h1>FreshStack</h1>
+          <p>Multi-Stack Tech Jobs &bull; Direct Official Links</p>
+        </div>
+      </a>
+      <button type="button" class="theme-btn" id="themeToggle" aria-label="Toggle dark mode">
+        <span id="themeIcon">🌙</span>
+        <span id="themeLabel">Dark</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Visible twice-daily update schedule notice -->
+    <section class="notice-banner" aria-label="Update schedule notice">
+      <div class="notice-main">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        <span>Note: This job list is updated 2 times a day at 11:00 AM and 7:00 PM IST.</span>
+      </div>
+      <div class="notice-meta">
+        <span id="lastUpdatedText">Last updated: Loading...</span>
+        <span id="nextUpdateText">Next update: Calculating...</span>
+      </div>
+    </section>
+
+    <div class="preview-banner" id="previewBanner">
+      Preview mode: showing sample listings because <code>jobs.json</code> could not be fetched directly. Deploy on Cloudflare Pages or run <code>python -m http.server</code> to load your live <code>jobs.json</code>.
+    </div>
+
+    <!-- 3 Filters -->
+    <section class="filters-card" aria-label="Filter jobs">
+      <div class="filters-grid">
+        <!-- Filter 1: Job Title / Company Search -->
+        <div class="filter-group">
+          <label for="titleFilter">1. Job Title or Company</label>
+          <input
+            type="search"
+            id="titleFilter"
+            class="input"
+            placeholder="e.g. Full Stack, Backend, Senior React, TCS..."
+            autocomplete="off"
+          />
+        </div>
+
+        <!-- Filter 2: Multi-Select Tech Stack & Role -->
+        <div class="filter-group" id="stackFilterWrap">
+          <label for="stackTrigger">2. Tech Stack &amp; Role (Multi-Select)</label>
+          <button
+            type="button"
+            id="stackTrigger"
+            class="multi-trigger"
+            aria-haspopup="true"
+            aria-expanded="false"
+            aria-controls="stackPanel"
+          >
+            <span id="stackTriggerText">All Languages &amp; Roles</span>
+            <span aria-hidden="true">▾</span>
+          </button>
+          <div id="stackPanel" class="multi-panel" role="dialog" aria-label="Select languages and roles">
+            <div id="stackOptions"></div>
+            <div class="panel-actions">
+              <button type="button" class="btn-link" id="clearStacksBtn">Clear selection</button>
+              <button type="button" class="btn-link" id="doneStacksBtn">Done</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Filter 3: Location -->
+        <div class="filter-group">
+          <label for="locationFilter">3. Location</label>
+          <select id="locationFilter" class="select">
+            <option value="">All Locations</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="active-chips" id="activeChips"></div>
+    </section>
+
+    <div class="results-bar">
+      <div>Showing <strong id="shownCount">0</strong> of <strong id="totalCount">0</strong> matching jobs</div>
+      <div class="sort-wrap">
+        <label for="sortSelect">Sort:</label>
+        <select id="sortSelect" class="sort-select">
+          <option value="newest">Newest Posted First</option>
+          <option value="oldest">Oldest Posted First</option>
+        </select>
+      </div>
+    </div>
+
+    <section class="jobs-grid" id="jobsGrid" aria-live="polite"></section>
+
+    <div class="load-more-wrap" id="loadMoreWrap" style="display: none;">
+      <button type="button" class="load-more-btn" id="loadMoreBtn">Load more jobs</button>
+    </div>
+  </main>
+
+  <footer class="container">
+    <div>
+      <strong>FreshStack</strong> — Updated automatically at <strong>11:00 AM &amp; 7:00 PM IST</strong>. Every link opens the original employer/job board listing directly.
+    </div>
+    <div>No logins, no tracking, zero stored personal data.</div>
+  </footer>
+
+  <script>
+    const STACK_GROUPS = [
+      {
+        label: 'Roles',
+        items: ['Full Stack', 'Frontend', 'Backend', 'Mobile', 'DevOps & Cloud', 'Data & AI', 'QA / Testing']
+      },
+      {
+        label: 'Languages & Frameworks',
+        items: [
+          'JavaScript', 'TypeScript', 'Node.js', 'React', 'Vue.js', 'Angular', 'Next.js',
+          'Python', 'Django / FastAPI', 'Java', 'Spring Boot', '.NET / C#',
+          'PHP / Laravel', 'Go / Golang', 'Flutter', 'AWS / Docker', 'SQL / Databases'
+        ]
+      }
+    ];
+
+    const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+    const PAGE_SIZE = 18;
+
+    let allJobs = [];
+    let filteredJobs = [];
+    let visibleCount = PAGE_SIZE;
+    const selectedStacks = new Set();
+
+    // Security helpers: sanitize all scraped content & URLs
+    function escapeHtml(value) {
+      return String(value ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function safeHttpUrl(rawUrl) {
+      try {
+        const parsed = new URL(String(rawUrl || '').trim());
+        return (parsed.protocol === 'https:' || parsed.protocol === 'http:') ? parsed.href : '#';
+      } catch {
+        return '#';
+      }
+    }
+
+    // Timezone-safe IST date helpers (India has no DST: UTC+5:30 = +330 mins)
+    function getIstTodayYmd() {
+      const parts = new Intl.DateTimeFormat('en-CA', {
+        timeZone: 'Asia/Kolkata',
+        year: 'numeric',
+        month: '2-digit',
+        day: '2-digit'
+      }).formatToParts(new Date());
+      const map = Object.fromEntries(parts.map(p => [p.type, p.value]));
+      return `${map.year}-${map.month}-${map.day}`;
+    }
+
+    function offsetYmd(daysOffset) {
+      const today = parseYmd(getIstTodayYmd());
+      const d = new Date((today.utcDay + daysOffset) * 86400000);
+      const y = d.getUTCFullYear();
+      const m = String(d.getUTCMonth() + 1).padStart(2, '0');
+      const day = String(d.getUTCDate()).padStart(2, '0');
+      return `${y}-${m}-${day}`;
+    }
+
+    function parseYmd(ymd) {
+      const match = /^(\d{4})-(\d{2})-(\d{2})/.exec(String(ymd || '').trim());
+      if (!match) return null;
+      const y = Number(match[1]);
+      const m = Number(match[2]);
+      const d = Number(match[3]);
+      return {
+        y, m, d,
+        utcDay: Math.floor(Date.UTC(y, m - 1, d) / 86400000)
+      };
+    }
+
+    function getPostedInfo(dateStr) {
+      const parsed = parseYmd(dateStr);
+      const today = parseYmd(getIstTodayYmd());
+      if (!parsed || !today) {
+        return {
+          relative: 'Date N/A',
+          exact: 'Not listed',
+          badgeClass: 'older',
+          sortVal: 0
+        };
+      }
+      const exact = `${String(parsed.d).padStart(2, '0')} ${MONTHS[parsed.m - 1]} ${parsed.y}`;
+      const diff = today.utcDay - parsed.utcDay;
+
+      if (diff <= 0) return { relative: 'Today', exact, badgeClass: 'today', sortVal: parsed.utcDay };
+      if (diff === 1) return { relative: 'Yesterday', exact, badgeClass: 'recent', sortVal: parsed.utcDay };
+      if (diff <= 3) return { relative: `${diff} days ago`, exact, badgeClass: 'recent', sortVal: parsed.utcDay };
+      return { relative: `${diff} days ago`, exact, badgeClass: 'older', sortVal: parsed.utcDay };
+    }
+
+    function updateNextRefreshClock() {
+      const now = new Date();
+      const ist = new Date(now.getTime() + 330 * 60 * 1000);
+      const minsNow = ist.getUTCHours() * 60 + ist.getUTCMinutes();
+      const slots = [
+        { mins: 11 * 60, label: '11:00 AM IST' },
+        { mins: 19 * 60, label: '7:00 PM IST' }
+      ];
+      let next = slots.find(s => s.mins > minsNow);
+      let diffMins;
+      if (next) {
+        diffMins = next.mins - minsNow;
+      } else {
+        next = slots[0];
+        diffMins = (24 * 60 - minsNow) + next.mins;
+      }
+      const h = Math.floor(diffMins / 60);
+      const m = diffMins % 60;
+      const inText = h > 0 ? `${h}h ${m}m` : `${m}m`;
+      document.getElementById('nextUpdateText').textContent = `Next update: ${next.label} (in ${inText})`;
+    }
+
+    // Fallback sample listings for local double-click preview (file://)
+    function getSampleJobs() {
+      return [
+        {
+          title: 'Senior Full Stack Developer (Node.js + React)',
+          company: 'Sample Tech Labs',
+          location: 'Ahmedabad, Gujarat',
+          is_remote: false,
+          source: 'LinkedIn',
+          date_posted: offsetYmd(0),
+          tags: ['Full Stack', 'Node.js', 'React', 'JavaScript', 'TypeScript', 'AWS / Docker'],
+          url: 'https://www.linkedin.com/jobs/'
+        },
+        {
+          title: 'Python / FastAPI Backend Engineer',
+          company: 'Demo Cloud Systems',
+          location: 'Bengaluru, Karnataka',
+          is_remote: true,
+          source: 'Naukri',
+          date_posted: offsetYmd(0),
+          tags: ['Backend', 'Python', 'Django / FastAPI', 'SQL / Databases', 'AWS / Docker'],
+          url: 'https://www.naukri.com/'
+        },
+        {
+          title: 'Vue.js & Frontend Developer',
+          company: 'Preview Digital Pvt Ltd',
+          location: 'Gandhinagar, Gujarat',
+          is_remote: false,
+          source: 'Naukri',
+          date_posted: offsetYmd(-1),
+          tags: ['Frontend', 'Vue.js', 'JavaScript', 'TypeScript'],
+          url: 'https://www.naukri.com/'
+        },
+        {
+          title: 'Java Spring Boot Microservices Developer',
+          company: 'Example FinTech',
+          location: 'Pune, Maharashtra',
+          is_remote: false,
+          source: 'LinkedIn',
+          date_posted: offsetYmd(-2),
+          tags: ['Backend', 'Java', 'Spring Boot', 'SQL / Databases'],
+          url: 'https://www.linkedin.com/jobs/'
+        },
+        {
+          title: 'Flutter Mobile App Developer',
+          company: 'Sample Apps Studio',
+          location: 'Remote, India',
+          is_remote: true,
+          source: 'LinkedIn',
+          date_posted: offsetYmd(-3),
+          tags: ['Mobile', 'Flutter'],
+          url: 'https://www.linkedin.com/jobs/'
+        },
+        {
+          title: 'QA Automation Engineer (Playwright / Python)',
+          company: 'Demo Quality Works',
+          location: 'Hyderabad, Telangana',
+          is_remote: false,
+          source: 'Naukri',
+          date_posted: offsetYmd(-5),
+          tags: ['QA / Testing', 'Python', 'JavaScript'],
+          url: 'https://www.naukri.com/'
+        }
+      ];
+    }
+
+    function buildStackDropdown() {
+      const container = document.getElementById('stackOptions');
+      container.innerHTML = STACK_GROUPS.map(group => `
+        <div class="panel-section-title">${escapeHtml(group.label)}</div>
+        <div class="checkbox-grid">
+          ${group.items.map(item => `
+            <label class="stack-option">
+              <input type="checkbox" value="${escapeHtml(item)}" />
+              <span>${escapeHtml(item)}</span>
+            </label>
+          `).join('')}
+        </div>
+      `).join('');
+
+      container.addEventListener('change', (e) => {
+        if (e.target.matches('input[type="checkbox"]')) {
+          if (e.target.checked) selectedStacks.add(e.target.value);
+          else selectedStacks.delete(e.target.value);
+          syncStackTriggerLabel();
+          visibleCount = PAGE_SIZE;
+          applyFilters();
+        }
+      });
+    }
+
+    function syncStackTriggerLabel() {
+      const el = document.getElementById('stackTriggerText');
+      const count = selectedStacks.size;
+      if (count === 0) el.textContent = 'All Languages & Roles';
+      else if (count === 1) el.textContent = Array.from(selectedStacks)[0];
+      else if (count === 2) el.textContent = Array.from(selectedStacks).join(', ');
+      else el.textContent = `${count} stacks / roles selected`;
+    }
+
+    function buildLocationOptions() {
+      const select = document.getElementById('locationFilter');
+      const previous = select.value;
+      const counts = new Map();
+      let remoteCount = 0;
+
+      for (const job of allJobs) {
+        if (job.is_remote) remoteCount++;
+        const loc = (job.location || '').trim();
+        if (loc && loc.toLowerCase() !== 'remote' && loc.toLowerCase() !== 'remote, india') {
+          counts.set(loc, (counts.get(loc) || 0) + 1);
+        }
+      }
+
+      const sortedLocs = Array.from(counts.entries()).sort((a, b) => a[0].localeCompare(b[0]));
+      let html = `<option value="">All Locations (${allJobs.length})</option>`;
+      if (remoteCount > 0) {
+        html += `<option value="__REMOTE__">Remote Only (${remoteCount})</option>`;
+      }
+      for (const [loc, cnt] of sortedLocs) {
+        html += `<option value="${escapeHtml(loc)}">${escapeHtml(loc)} (${cnt})</option>`;
+      }
+      select.innerHTML = html;
+      if (Array.from(select.options).some(o => o.value === previous)) {
+        select.value = previous;
+      }
+    }
+
+    function renderActiveChips() {
+      const wrap = document.getElementById('activeChips');
+      const chips = [];
+      const query = document.getElementById('titleFilter').value.trim();
+      const locVal = document.getElementById('locationFilter').value;
+
+      if (query) {
+        chips.push({ label: `Title: "${query}"`, action: 'title' });
+      }
+      for (const st of selectedStacks) {
+        chips.push({ label: st, action: 'stack', value: st });
+      }
+      if (locVal) {
+        chips.push({ label: locVal === '__REMOTE__' ? 'Location: Remote' : `Location: ${locVal}`, action: 'location' });
+      }
+
+      if (chips.length === 0) {
+        wrap.innerHTML = '';
+        return;
+      }
+
+      wrap.innerHTML = chips.map(c => `
+        <span class="chip">
+          ${escapeHtml(c.label)}
+          <button type="button" data-action="${escapeHtml(c.action)}" data-value="${escapeHtml(c.value || '')}" aria-label="Remove filter">&times;</button>
+        </span>
+      `).join('') + `<button type="button" class="btn-link" id="resetAllBtn">Clear all</button>`;
+    }
+
+    function applyFilters() {
+      const query = document.getElementById('titleFilter').value.trim().toLowerCase();
+      const locVal = document.getElementById('locationFilter').value;
+      const sortOrder = document.getElementById('sortSelect').value;
+
+      filteredJobs = allJobs.filter(job => {
+        // 1. Job title / company / stack search
+        if (query) {
+          const haystack = `${job.title || ''} ${job.company || ''} ${(job.tags || []).join(' ')}`.toLowerCase();
+          if (!haystack.includes(query)) return false;
+        }
+
+        // 2. Tech stack & role multi-select (OR match within selected tags)
+        if (selectedStacks.size > 0) {
+          const jobTags = new Set(job.tags || []);
+          const fallbackText = `${job.title || ''} ${(job.tags || []).join(' ')}`.toLowerCase();
+          const matched = Array.from(selectedStacks).some(sel => {
+            if (jobTags.has(sel)) return true;
+            return fallbackText.includes(sel.toLowerCase());
+          });
+          if (!matched) return false;
+        }
+
+        // 3. Location filter
+        if (locVal === '__REMOTE__') {
+          if (!job.is_remote) return false;
+        } else if (locVal) {
+          if ((job.location || '').trim() !== locVal) return false;
+        }
+
+        return true;
+      });
+
+      filteredJobs.sort((a, b) => {
+        const av = getPostedInfo(a.date_posted).sortVal;
+        const bv = getPostedInfo(b.date_posted).sortVal;
+        return sortOrder === 'oldest' ? av - bv : bv - av;
+      });
+
+      renderActiveChips();
+      renderJobs();
+    }
+
+    function renderJobs() {
+      const grid = document.getElementById('jobsGrid');
+      const slice = filteredJobs.slice(0, visibleCount);
+      document.getElementById('shownCount').textContent = String(slice.length);
+      document.getElementById('totalCount').textContent = String(filteredJobs.length);
+
+      if (slice.length === 0) {
+        grid.innerHTML = `
+          <div class="empty-state">
+            <h3>No matching jobs found</h3>
+            <p>Try clearing one of the filters or switching location to All Locations.</p>
+          </div>
+        `;
+        document.getElementById('loadMoreWrap').style.display = 'none';
+        return;
+      }
+
+      grid.innerHTML = slice.map(job => {
+        const posted = getPostedInfo(job.date_posted);
+        const tags = (job.tags || []).slice(0, 5);
+        const applyHref = safeHttpUrl(job.url);
+
+        return `
+          <article class="job-card">
+            <div class="card-top">
+              <span class="date-badge ${posted.badgeClass}">
+                📅 ${escapeHtml(posted.relative)}
+              </span>
+              <span class="source-badge">${escapeHtml(job.source || 'Job Board')}</span>
+            </div>
+
+            <div>
+              <h2 class="job-title">${escapeHtml(job.title || 'Untitled Role')}</h2>
+              <p class="job-company">${escapeHtml(job.company || 'Company not listed')}</p>
+            </div>
+
+            <div class="job-meta">
+              <span>📍 ${escapeHtml(job.location || 'Location not listed')}</span>
+              ${job.is_remote ? '<span class="remote-pill">Remote</span>' : ''}
+            </div>
+
+            ${tags.length ? `
+              <div class="tags">
+                ${tags.map(t => `<span class="tag">${escapeHtml(t)}</span>`).join('')}
+              </div>
+            ` : ''}
+
+            <div class="card-footer">
+              <div class="posted-exact">Posted: <strong>${escapeHtml(posted.exact)}</strong></div>
+              <a href="${escapeHtml(applyHref)}" target="_blank" rel="noopener noreferrer" class="apply-btn">
+                Open &amp; Apply ↗
+              </a>
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      const loadMoreWrap = document.getElementById('loadMoreWrap');
+      if (filteredJobs.length > visibleCount) {
+        const remaining = filteredJobs.length - visibleCount;
+        document.getElementById('loadMoreBtn').textContent = `Load more jobs (${remaining} left)`;
+        loadMoreWrap.style.display = 'flex';
+      } else {
+        loadMoreWrap.style.display = 'none';
+      }
+    }
+
+    function clearAllFilters() {
+      document.getElementById('titleFilter').value = '';
+      document.getElementById('locationFilter').value = '';
+      selectedStacks.clear();
+      document.querySelectorAll('#stackOptions input[type="checkbox"]').forEach(cb => { cb.checked = false; });
+      syncStackTriggerLabel();
+      visibleCount = PAGE_SIZE;
+      applyFilters();
+    }
+
+    function setupEvents() {
+      document.getElementById('titleFilter').addEventListener('input', () => {
+        visibleCount = PAGE_SIZE;
+        applyFilters();
+      });
+
+      document.getElementById('locationFilter').addEventListener('change', () => {
+        visibleCount = PAGE_SIZE;
+        applyFilters();
+      });
+
+      document.getElementById('sortSelect').addEventListener('change', () => {
+        visibleCount = PAGE_SIZE;
+        applyFilters();
+      });
+
+      document.getElementById('loadMoreBtn').addEventListener('click', () => {
+        visibleCount += PAGE_SIZE;
+        renderJobs();
+      });
+
+      const trigger = document.getElementById('stackTrigger');
+      const panel = document.getElementById('stackPanel');
+
+      function setPanel(open) {
+        panel.classList.toggle('open', open);
+        trigger.setAttribute('aria-expanded', String(open));
+      }
+
+      trigger.addEventListener('click', () => setPanel(!panel.classList.contains('open')));
+      document.getElementById('doneStacksBtn').addEventListener('click', () => setPanel(false));
+      document.getElementById('clearStacksBtn').addEventListener('click', () => {
+        selectedStacks.clear();
+        document.querySelectorAll('#stackOptions input[type="checkbox"]').forEach(cb => { cb.checked = false; });
+        syncStackTriggerLabel();
+        visibleCount = PAGE_SIZE;
+        applyFilters();
+      });
+
+      document.addEventListener('click', (e) => {
+        if (!document.getElementById('stackFilterWrap').contains(e.target)) {
+          setPanel(false);
+        }
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') setPanel(false);
+      });
+
+      document.getElementById('activeChips').addEventListener('click', (e) => {
+        if (e.target.id === 'resetAllBtn') {
+          clearAllFilters();
+          return;
+        }
+        const btn = e.target.closest('button[data-action]');
+        if (!btn) return;
+        const action = btn.dataset.action;
+        if (action === 'title') document.getElementById('titleFilter').value = '';
+        if (action === 'location') document.getElementById('locationFilter').value = '';
+        if (action === 'stack') {
+          const val = btn.dataset.value;
+          selectedStacks.delete(val);
+          document.querySelectorAll('#stackOptions input[type="checkbox"]').forEach(cb => {
+            if (cb.value === val) cb.checked = false;
+          });
+          syncStackTriggerLabel();
+        }
+        visibleCount = PAGE_SIZE;
+        applyFilters();
+      });
+
+      // Theme toggle
+      const themeBtn = document.getElementById('themeToggle');
+      function applyTheme(theme) {
+        document.documentElement.setAttribute('data-theme', theme);
+        document.getElementById('themeIcon').textContent = theme === 'dark' ? '☀️' : '🌙';
+        document.getElementById('themeLabel').textContent = theme === 'dark' ? 'Light' : 'Dark';
+        try { localStorage.setItem('freshstack-theme', theme); } catch {}
+      }
+      let savedTheme = 'light';
+      try { savedTheme = localStorage.getItem('freshstack-theme') || 'light'; } catch {}
+      applyTheme(savedTheme);
+      themeBtn.addEventListener('click', () => {
+        const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        applyTheme(next);
+      });
+    }
+
+    async function init() {
+      buildStackDropdown();
+      setupEvents();
+      updateNextRefreshClock();
+      setInterval(updateNextRefreshClock, 30000);
+
+      try {
+        const res = await fetch(`./jobs.json?v=${Date.now()}`, { cache: 'no-store' });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json();
+        allJobs = Array.isArray(data.jobs) ? data.jobs : [];
+        const updatedText = data.meta?.updated_at_ist || 'Not yet updated';
+        document.getElementById('lastUpdatedText').textContent = `Last updated: ${updatedText}`;
+      } catch {
+        allJobs = getSampleJobs();
+        document.getElementById('previewBanner').style.display = 'block';
+        document.getElementById('lastUpdatedText').textContent = 'Last updated: Sample preview';
+      }
+
+      buildLocationOptions();
+      applyFilters();
+    }
+
+    init();
+  </script>
+</body>
+</html>
