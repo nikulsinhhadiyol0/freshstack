@@ -1,8 +1,8 @@
 {
   "meta": {
-    "updated_at_ist": "25 Dec 2026, 06:01 PM IST",
+    "updated_at_ist": "26 Dec 2026, 12:56 AM IST",
     "schedule_note": "Updated 2 times daily at 11:00 AM and 7:00 PM IST.",
-    "total_jobs": 638
+    "total_jobs": 669
   },
   "jobs": [
     {
@@ -400,7 +400,7 @@
       "location": "Mumbai (All Areas), Hyderabad, Bengaluru",
       "is_remote": false,
       "source": "Naukri",
-      "date_posted": "2026-12-24",
+      "date_posted": "2026-12-25",
       "tags": [
         "QA / Testing",
         ".NET / C#"
@@ -413,7 +413,7 @@
       "location": "Mumbai (All Areas), Hyderabad, Bengaluru",
       "is_remote": false,
       "source": "Naukri",
-      "date_posted": "2026-12-24",
+      "date_posted": "2026-12-25",
       "tags": [
         "QA / Testing",
         ".NET / C#"
@@ -426,7 +426,7 @@
       "location": "Mumbai (All Areas), Hyderabad, Bengaluru",
       "is_remote": false,
       "source": "Naukri",
-      "date_posted": "2026-12-24",
+      "date_posted": "2026-12-25",
       "tags": [
         "QA / Testing",
         ".NET / C#"
@@ -439,11 +439,301 @@
       "location": "Mumbai (All Areas), Hyderabad, Bengaluru",
       "is_remote": false,
       "source": "Naukri",
-      "date_posted": "2026-12-24",
+      "date_posted": "2026-12-25",
       "tags": [
         ".NET / C#"
       ],
       "url": "https://www.naukri.com/job-listings-automation-tester-infosys-hyderabad-bengaluru-mumbai-all-areas-3-to-8-years-240926037684"
+    },
+    {
+      "title": "Automation Test Engineer",
+      "company": "Infosys",
+      "location": "Mumbai (All Areas), Hyderabad, Bengaluru",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-25",
+      "tags": [
+        "QA / Testing",
+        ".NET / C#"
+      ],
+      "url": "https://www.naukri.com/job-listings-automation-test-engineer-infosys-hyderabad-bengaluru-mumbai-all-areas-3-to-8-years-141026037469"
+    },
+    {
+      "title": "Snowflake Engineer",
+      "company": "Trading Technologies",
+      "location": "Greater Ahmedabad Area",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-25",
+      "tags": [
+        "JavaScript",
+        "Node.js",
+        "React"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4497515240"
+    },
+    {
+      "title": "Senior Application Software Engineer",
+      "company": "Oracle",
+      "location": "Ahmedabad, Gujarat",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-25",
+      "tags": [
+        "JavaScript",
+        "Node.js",
+        "React"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4488274920"
+    },
+    {
+      "title": "Senior Software Engineer - Full Stack",
+      "company": "Microsoft",
+      "location": "Hyderabad, Telangana",
+      "is_remote": true,
+      "source": "Linkedin",
+      "date_posted": "2026-12-25",
+      "tags": [
+        "Full Stack",
+        "Frontend",
+        "JavaScript",
+        "Vue.js",
+        "Angular"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4482051801"
+    },
+    {
+      "title": "Senior Front-End Developer (Angular)",
+      "company": "Flexiple",
+      "location": "India",
+      "is_remote": true,
+      "source": "Linkedin",
+      "date_posted": "2026-12-25",
+      "tags": [
+        "Frontend",
+        "JavaScript",
+        "Vue.js",
+        "Angular"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4506354663"
+    },
+    {
+      "title": "Senior Java Developer",
+      "company": "Persistent Systems",
+      "location": "Pune Division, Maharashtra",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-25",
+      "tags": [
+        "Java",
+        "Spring Boot"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4505246699"
+    },
+    {
+      "title": "Software Engineer II (Backend)",
+      "company": "PUMA Group",
+      "location": "Pune Division, Maharashtra",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-25",
+      "tags": [
+        "Backend",
+        "Java",
+        "Spring Boot"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4490348872"
+    },
+    {
+      "title": "Software Engineer II (Backend) - Consumer Intelligence & Engagement",
+      "company": "PUMA Group",
+      "location": "Pune Division, Maharashtra",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-25",
+      "tags": [
+        "Backend",
+        "Java",
+        "Spring Boot"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4506363210"
+    },
+    {
+      "title": "Sr. Technology Associate / Technical Specialist.",
+      "company": "Colgate-Palmolive",
+      "location": "Mumbai Metropolitan Region",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-25",
+      "tags": [
+        ".NET / C#"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4497322166"
+    },
+    {
+      "title": "Analyst - Data Engineer",
+      "company": "Puma Energy",
+      "location": "Mumbai Metropolitan Region",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-25",
+      "tags": [
+        "Data & AI",
+        ".NET / C#"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4455415974"
+    },
+    {
+      "title": "Senior Software Engineer",
+      "company": "Deliveroo",
+      "location": "Hyderabad, Telangana",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-25",
+      "tags": [
+        "Backend",
+        "Go / Golang"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4481327030"
+    },
+    {
+      "title": "Senior Software Engineer - GitHub",
+      "company": "Microsoft",
+      "location": "Hyderabad, Telangana",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-25",
+      "tags": [
+        "Backend",
+        "Go / Golang"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4490354716"
+    },
+    {
+      "title": "App Developer",
+      "company": "Creators Mind™",
+      "location": "Patna, Bihar",
+      "is_remote": true,
+      "source": "Linkedin",
+      "date_posted": "2026-12-25",
+      "tags": [
+        "Mobile",
+        "Flutter"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4504278175"
+    },
+    {
+      "title": "AWS DevOps _ QLTY",
+      "company": "Infosys",
+      "location": "Bengaluru East, Karnataka",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-25",
+      "tags": [
+        "DevOps & Cloud",
+        "AWS / Docker"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4472851455"
+    },
+    {
+      "title": "Staff Devops Engineer",
+      "company": "Bazaarvoice",
+      "location": "Bengaluru, Karnataka",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-25",
+      "tags": [
+        "DevOps & Cloud",
+        "AWS / Docker"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4490567985"
+    },
+    {
+      "title": "Cloud Engineer - 5+yrs - SRE, Cloud Operations, DevOps / Platform Engineering",
+      "company": "Cisco",
+      "location": "Bengaluru, Karnataka",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-25",
+      "tags": [
+        "DevOps & Cloud",
+        "AWS / Docker"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4498208680"
+    },
+    {
+      "title": "DevOps Engineer AWS & Cybersecurity - Delhi NCrC& Bangalore",
+      "company": "Shree Trishakti Group",
+      "location": "Bengaluru, Delhi / NCR",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-25",
+      "tags": [
+        "DevOps & Cloud",
+        "AWS / Docker"
+      ],
+      "url": "https://www.naukri.com/job-listings-devops-engineer-aws-cybersecurity-delhi-ncrc-bangalore-shree-trishakti-group-bengaluru-delhi-ncr-7-to-12-years-251226011886"
+    },
+    {
+      "title": "Senior Consultant - Tech Consulting - National - CNS - TC - Digital Engineering - New Delhi",
+      "company": "EY",
+      "location": "Delhi",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-25",
+      "tags": [
+        "Data & AI"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4488509418"
+    },
+    {
+      "title": "Solution Engineer",
+      "company": "Infobip",
+      "location": "Delhi, Delhi",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-25",
+      "tags": [
+        "Data & AI"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4450324932"
+    },
+    {
+      "title": "Generative AI Engineer",
+      "company": "Easemytrip",
+      "location": "Gurugram",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-25",
+      "tags": [
+        "Data & AI"
+      ],
+      "url": "https://www.naukri.com/job-listings-generative-ai-engineer-easemytrip-com-gurugram-1-to-4-years-120525010837"
+    },
+    {
+      "title": "Senior Full Stack QA Engineer",
+      "company": "Ciklum India",
+      "location": "Chennai, Tamil Nadu",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-25",
+      "tags": [
+        "Full Stack",
+        "QA / Testing"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4488183786"
+    },
+    {
+      "title": "ETL Tester",
+      "company": "Kumaran Systems",
+      "location": "Chennai, Tamil Nadu",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-25",
+      "tags": [
+        "QA / Testing"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4498505054"
     },
     {
       "title": "Generative AI _infosys",
@@ -1142,7 +1432,7 @@
       "url": "https://www.linkedin.com/jobs/view/4506118617"
     },
     {
-      "title": "Backend Java, AWS Developer",
+      "title": "Backend AWS Developer",
       "company": "Accelon Consulting",
       "location": "Pune District, Maharashtra",
       "is_remote": false,
@@ -2408,7 +2698,7 @@
     {
       "title": "Mobile App Developer - Senior Associate",
       "company": "PwC Acceleration Center India",
-      "location": "Andhra Pradesh",
+      "location": "Bengaluru East, Karnataka",
       "is_remote": true,
       "source": "Linkedin",
       "date_posted": "2026-12-24",
@@ -2492,6 +2782,136 @@
         "QA / Testing"
       ],
       "url": "https://www.linkedin.com/jobs/view/4497116595"
+    },
+    {
+      "title": "Specialist Programmer",
+      "company": "Infosys",
+      "location": "Bengaluru East, Karnataka",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-24",
+      "tags": [
+        "Python",
+        "Django / FastAPI"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4471387681"
+    },
+    {
+      "title": "Full Stack Developer – React & Python",
+      "company": "Innova ESI",
+      "location": "Bengaluru, Karnataka",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-24",
+      "tags": [
+        "Full Stack",
+        "JavaScript",
+        "React",
+        "Python",
+        "Django / FastAPI"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4506164466"
+    },
+    {
+      "title": "Full Stack Dot Net Developer",
+      "company": "Mivanta India Ahmedabad",
+      "location": "Ahmedabad",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-24",
+      "tags": [
+        "Full Stack",
+        "PHP / Laravel"
+      ],
+      "url": "https://www.naukri.com/job-listings-full-stack-dot-net-developer-mivanta-ahmedabad-5-to-10-years-241226500756"
+    },
+    {
+      "title": "Senior Software Engineer I [T500-31773]",
+      "company": "Marriott Tech Accelerator",
+      "location": "Hyderabad, Telangana",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-24",
+      "tags": [
+        "Backend",
+        "Go / Golang"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4506178326"
+    },
+    {
+      "title": "Android App Development Internship in Pune",
+      "company": "BotMakers Private Limited",
+      "location": "Pune Division, Maharashtra",
+      "is_remote": true,
+      "source": "Linkedin",
+      "date_posted": "2026-12-24",
+      "tags": [
+        "Mobile",
+        "Flutter"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4506106746"
+    },
+    {
+      "title": "Lead Platform Engineer AWS",
+      "company": "Q2",
+      "location": "Bengaluru, Karnataka",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-24",
+      "tags": [
+        "DevOps & Cloud",
+        "AWS / Docker"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4480022072"
+    },
+    {
+      "title": "Senior Platform Engineer",
+      "company": "IG Group",
+      "location": "Bengaluru, Karnataka",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-24",
+      "tags": [
+        "DevOps & Cloud",
+        "AWS / Docker"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4503894805"
+    },
+    {
+      "title": "Asset Management & Reliability Solution Architect",
+      "company": "Tata Consultancy Services",
+      "location": "Delhi",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-24",
+      "tags": [
+        "Data & AI"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4505204119"
+    },
+    {
+      "title": "QA Automation Engineer",
+      "company": "Quest Global",
+      "location": "Chennai, Tamil Nadu",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-24",
+      "tags": [
+        "QA / Testing"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4504971338"
+    },
+    {
+      "title": "Test Engineer",
+      "company": "Trane Technologies",
+      "location": "Chennai, Tamil Nadu",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-24",
+      "tags": [
+        "QA / Testing"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4454272529"
     },
     {
       "title": "Lead Product Engineer",
@@ -5306,19 +5726,6 @@
         ".NET / C#"
       ],
       "url": "https://www.linkedin.com/jobs/view/4243820250"
-    },
-    {
-      "title": "Automation Test Engineer",
-      "company": "Infosys",
-      "location": "Mumbai (All Areas), Hyderabad, Bengaluru",
-      "is_remote": false,
-      "source": "Naukri",
-      "date_posted": "2026-12-22",
-      "tags": [
-        "QA / Testing",
-        ".NET / C#"
-      ],
-      "url": "https://www.naukri.com/job-listings-automation-test-engineer-infosys-hyderabad-bengaluru-mumbai-all-areas-3-to-8-years-141026037469"
     },
     {
       "title": "Technical Lead - Microsoft D365 F & O",
