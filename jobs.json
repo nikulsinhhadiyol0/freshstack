@@ -1,8 +1,8 @@
 {
   "meta": {
-    "updated_at_ist": "26 Dec 2026, 12:56 AM IST",
+    "updated_at_ist": "26 Dec 2026, 05:22 PM IST",
     "schedule_note": "Updated 2 times daily at 11:00 AM and 7:00 PM IST.",
-    "total_jobs": 669
+    "total_jobs": 716
   },
   "jobs": [
     {
@@ -11,12 +11,417 @@
       "location": "Bengaluru East, Karnataka",
       "is_remote": false,
       "source": "Linkedin",
-      "date_posted": "2026-12-25",
+      "date_posted": "2026-12-26",
       "tags": [
         "DevOps & Cloud",
         "AWS / Docker"
       ],
       "url": "https://www.linkedin.com/jobs/view/4495793790"
+    },
+    {
+      "title": "Member Technical Staff II",
+      "company": "NIELSEN",
+      "location": "Bengaluru, Karnataka",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-26",
+      "tags": [
+        "Python",
+        "Django / FastAPI"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4494835326"
+    },
+    {
+      "title": "MS Dynamics CRM Technical Consultant",
+      "company": "Capgemini",
+      "location": "Gandhinagar, Gujarat",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-26",
+      "tags": [
+        "Full Stack"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4506383585"
+    },
+    {
+      "title": "Associate Software Engineer",
+      "company": "TalentRabbit",
+      "location": "Ahmedabad, Gujarat",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-26",
+      "tags": [
+        "Full Stack"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4504294240"
+    },
+    {
+      "title": "Backend Developer (Fresher)",
+      "company": "MailerMen",
+      "location": "Ahmedabad, Gujarat",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-26",
+      "tags": [
+        "Backend",
+        "PHP / Laravel"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4505500016"
+    },
+    {
+      "title": "Functional Consultant - Dynamics CRM - India",
+      "company": "Synoptek",
+      "location": "Ahmedabad, Gujarat",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-26",
+      "tags": [
+        "Full Stack"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4498138308"
+    },
+    {
+      "title": "Customer Care Executive",
+      "company": "Talent Acquaintance",
+      "location": "Ahmedabad, Gandhinagar, Jaipur",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-26",
+      "tags": [
+        "Full Stack"
+      ],
+      "url": "https://www.naukri.com/job-listings-customer-care-executive-talent-acquaintance-gandhinagar-ahmedabad-jaipur-0-to-5-years-261226004736"
+    },
+    {
+      "title": "Manager Technology | Python",
+      "company": "Publicis Sapient",
+      "location": "Bengaluru, Karnataka",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-26",
+      "tags": [
+        "Python",
+        "Django / FastAPI"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4444192128"
+    },
+    {
+      "title": "Senior AI Architect - Java/J2EE | Enterprise GenAI | Agentic AI",
+      "company": "Sdna Global",
+      "location": "Bengaluru",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-26",
+      "tags": [
+        "Data & AI",
+        "Python",
+        "Django / FastAPI",
+        "Java"
+      ],
+      "url": "https://www.naukri.com/job-listings-senior-ai-architect-java-j2ee-enterprise-genai-agentic-ai-sdna-global-bengaluru-14-to-24-years-261226005621"
+    },
+    {
+      "title": "Full Stack Engineer(React)",
+      "company": "Algoleap Technologies",
+      "location": "Bangalore Rural",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-26",
+      "tags": [
+        "Full Stack",
+        "JavaScript",
+        "React",
+        "Python",
+        "Django / FastAPI"
+      ],
+      "url": "https://www.naukri.com/job-listings-full-stack-engineer-react-algoleap-technologies-pvt-ltd-bangalore-rural-8-to-10-years-261226003037"
+    },
+    {
+      "title": "Senior Software Engineer",
+      "company": "Qualys",
+      "location": "Pune Division, Maharashtra",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-26",
+      "tags": [
+        "Java",
+        "Spring Boot"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4489094915"
+    },
+    {
+      "title": "Custom Software Engineer (Spring Boot, 5-7 yrs)",
+      "company": "Archer",
+      "location": "Pune Division, Maharashtra",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-26",
+      "tags": [
+        "Java",
+        "Spring Boot"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4505291104"
+    },
+    {
+      "title": "Staff Software Development Engineer - Java/Go + Distributed Systems",
+      "company": "Zscaler",
+      "location": "Greater Hyderabad Area",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-26",
+      "tags": [
+        "Backend",
+        "Java",
+        "Go / Golang"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4490316527"
+    },
+    {
+      "title": "Senior Software Engineer I-DigitalOcean Kubernetes (DOKS)",
+      "company": "DigitalOcean",
+      "location": "Hyderabad, Telangana",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-26",
+      "tags": [
+        "Backend",
+        "DevOps & Cloud",
+        "Go / Golang",
+        "AWS / Docker"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4498514895"
+    },
+    {
+      "title": "Senior Software Engineer II-DigitalOcean Kubernetes (DOKS)",
+      "company": "DigitalOcean",
+      "location": "Hyderabad, Telangana",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-26",
+      "tags": [
+        "Backend",
+        "DevOps & Cloud",
+        "Go / Golang",
+        "AWS / Docker"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4498514906"
+    },
+    {
+      "title": "Senior Staff Software Engineer",
+      "company": "Teradata",
+      "location": "Hyderabad, Telangana",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-26",
+      "tags": [
+        "Backend",
+        "Go / Golang"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4473762269"
+    },
+    {
+      "title": "Senior Software Engineer - Cloud AI",
+      "company": "Teradata",
+      "location": "Hyderabad, Telangana",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-26",
+      "tags": [
+        "Backend",
+        "Data & AI",
+        "Go / Golang"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4471976006"
+    },
+    {
+      "title": "Specialist, Software Engineer - India",
+      "company": "Nationwide",
+      "location": "Hyderabad, Telangana",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-26",
+      "tags": [
+        "Backend",
+        "Go / Golang"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4497333289"
+    },
+    {
+      "title": "Mobile Application Software Engineer - Toro Technology Center India",
+      "company": "Toro Technology Center - India",
+      "location": "Pune Division, Maharashtra",
+      "is_remote": true,
+      "source": "Linkedin",
+      "date_posted": "2026-12-26",
+      "tags": [
+        "Mobile",
+        "Flutter"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4474152661"
+    },
+    {
+      "title": "Frontend Engineer",
+      "company": "Flexiple",
+      "location": "India",
+      "is_remote": true,
+      "source": "Linkedin",
+      "date_posted": "2026-12-26",
+      "tags": [
+        "Frontend",
+        "Mobile",
+        "Flutter"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4506366996"
+    },
+    {
+      "title": "Mobile Application Development Intern (Flutter & React Native)",
+      "company": "Cyfenix Innovative Solutions",
+      "location": "Bengaluru East, Karnataka",
+      "is_remote": true,
+      "source": "Linkedin",
+      "date_posted": "2026-12-26",
+      "tags": [
+        "Mobile",
+        "JavaScript",
+        "React",
+        "Flutter"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4504296618"
+    },
+    {
+      "title": "Application Developer Intern",
+      "company": "ThinkNovaa",
+      "location": "India",
+      "is_remote": true,
+      "source": "Linkedin",
+      "date_posted": "2026-12-26",
+      "tags": [
+        "Mobile",
+        "Flutter"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4505263860"
+    },
+    {
+      "title": "Devops Engineer",
+      "company": "Infosys",
+      "location": "Bengaluru East, Karnataka",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-26",
+      "tags": [
+        "DevOps & Cloud",
+        "AWS / Docker"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4505267761"
+    },
+    {
+      "title": "Senior AWS SRE (CloudFormation & Jenkins)",
+      "company": "UST",
+      "location": "Bengaluru, Karnataka",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-26",
+      "tags": [
+        "DevOps & Cloud",
+        "AWS / Docker"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4480018054"
+    },
+    {
+      "title": "Principal Architect, Frontier AI Offense & Defense Security",
+      "company": "Flexiple",
+      "location": "Delhi",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-26",
+      "tags": [
+        "Data & AI"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4506396475"
+    },
+    {
+      "title": "Lead Meteorologist - Renewable Energy Forecasting",
+      "company": "BioSky",
+      "location": "New Delhi, Delhi",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-26",
+      "tags": [
+        "Data & AI"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4505269654"
+    },
+    {
+      "title": "Assistant Vice President",
+      "company": "EXL",
+      "location": "Delhi Cantonment, Delhi",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-26",
+      "tags": [
+        "Data & AI"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4446740111"
+    },
+    {
+      "title": "Software Developer",
+      "company": "House Of Vacations",
+      "location": "New Delhi(Connaught Place)",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-26",
+      "tags": [
+        "Data & AI"
+      ],
+      "url": "https://www.naukri.com/job-listings-software-developer-house-of-vacations-new-delhi-2-to-7-years-261226004161"
+    },
+    {
+      "title": "Automation Testers",
+      "company": "Kumaran Systems",
+      "location": "Chennai, Tamil Nadu",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-26",
+      "tags": [
+        "QA / Testing"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4456462445"
+    },
+    {
+      "title": "Senior Engineer",
+      "company": "Qualcomm",
+      "location": "Chennai, Tamil Nadu",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-26",
+      "tags": [
+        "QA / Testing"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4463516242"
+    },
+    {
+      "title": "Senior C++ Engineer",
+      "company": "NeuraNx.ai",
+      "location": "Chennai, Tamil Nadu",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-26",
+      "tags": [
+        "QA / Testing"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4505271985"
+    },
+    {
+      "title": "DEVELOPER L4",
+      "company": "Wipro",
+      "location": "Chennai, Tamil Nadu",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-26",
+      "tags": [
+        "QA / Testing"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4506369714"
     },
     {
       "title": "Lead/Senior Developer - AWS CDK, TypeScript",
@@ -734,6 +1139,134 @@
         "QA / Testing"
       ],
       "url": "https://www.linkedin.com/jobs/view/4498505054"
+    },
+    {
+      "title": "Software Developer 4",
+      "company": "Oracle",
+      "location": "Ahmedabad, Gujarat",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-25",
+      "tags": [
+        "Full Stack"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4504233143"
+    },
+    {
+      "title": "Dotnet Developer",
+      "company": "TM Softech",
+      "location": "Ahmedabad, Gujarat",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-25",
+      "tags": [
+        "Full Stack",
+        ".NET / C#"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4504264525"
+    },
+    {
+      "title": "Backend Engineer - AI Labs",
+      "company": "IDFC FIRST Bank",
+      "location": "Bengaluru, Karnataka",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-25",
+      "tags": [
+        "Backend",
+        "Data & AI",
+        "Python",
+        "Django / FastAPI"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4455402531"
+    },
+    {
+      "title": "Java Fullstack Developer",
+      "company": "Citi",
+      "location": "Pune Division, Maharashtra",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-25",
+      "tags": [
+        "Full Stack",
+        "Java",
+        "Spring Boot"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4489217048"
+    },
+    {
+      "title": "Senior Application Developer",
+      "company": "Light & Wonder",
+      "location": "Bengaluru, Karnataka",
+      "is_remote": true,
+      "source": "Linkedin",
+      "date_posted": "2026-12-25",
+      "tags": [
+        "Mobile",
+        "Flutter"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4495806172"
+    },
+    {
+      "title": "Senior Platform Engineer",
+      "company": "Synechron",
+      "location": "Greater Bengaluru Area",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-25",
+      "tags": [
+        "DevOps & Cloud",
+        "AWS / Docker"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4497309289"
+    },
+    {
+      "title": "Remote Mathematics Expert (PhD)",
+      "company": "Turing",
+      "location": "Delhi",
+      "is_remote": true,
+      "source": "Linkedin",
+      "date_posted": "2026-12-25",
+      "tags": [
+        "Data & AI"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4505227691"
+    },
+    {
+      "title": "Analyst",
+      "company": "Tata Communications",
+      "location": "Delhi, Delhi",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-25",
+      "tags": [
+        "Data & AI"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4505256960"
+    },
+    {
+      "title": "IT Delivery",
+      "company": "Infosys",
+      "location": "Chennai, Tamil Nadu",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-25",
+      "tags": [
+        "QA / Testing"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4505263529"
+    },
+    {
+      "title": "Software Engineer",
+      "company": "Aditi Consulting",
+      "location": "Chennai, Tamil Nadu",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-25",
+      "tags": [
+        "QA / Testing"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4492795894"
     },
     {
       "title": "Generative AI _infosys",
@@ -1970,18 +2503,6 @@
       "url": "https://www.linkedin.com/jobs/view/4496945206"
     },
     {
-      "title": "Software Developer 4",
-      "company": "Oracle",
-      "location": "Ahmedabad, Gujarat",
-      "is_remote": false,
-      "source": "Linkedin",
-      "date_posted": "2026-12-24",
-      "tags": [
-        "Full Stack"
-      ],
-      "url": "https://www.linkedin.com/jobs/view/4504233143"
-    },
-    {
       "title": "Solution Architect",
       "company": "TechBlocks",
       "location": "Ahmedabad",
@@ -2698,7 +3219,7 @@
     {
       "title": "Mobile App Developer - Senior Associate",
       "company": "PwC Acceleration Center India",
-      "location": "Bengaluru East, Karnataka",
+      "location": "Andhra Pradesh",
       "is_remote": true,
       "source": "Linkedin",
       "date_posted": "2026-12-24",
@@ -2912,6 +3433,116 @@
         "QA / Testing"
       ],
       "url": "https://www.linkedin.com/jobs/view/4454272529"
+    },
+    {
+      "title": "Senior Platform Engineer (AWS/Python/Snowflake)",
+      "company": "Trading Technologies",
+      "location": "Greater Ahmedabad Area",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-24",
+      "tags": [
+        "Full Stack",
+        "DevOps & Cloud",
+        "Python",
+        "AWS / Docker"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4496930739"
+    },
+    {
+      "title": "Recruitment Executive (Einfochips)",
+      "company": "Einfochips (an Arrow Company)",
+      "location": "Ahmedabad",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-24",
+      "tags": [
+        "Full Stack"
+      ],
+      "url": "https://www.naukri.com/job-listings-recruitment-executive-einfochips-einfochips-an-arrow-company-ahmedabad-5-to-7-years-241226501279"
+    },
+    {
+      "title": "Telecom NMS Full Stack Engineer – Python (Django/FastAPI), React, NETCONF/YANG",
+      "company": "Neev",
+      "location": "Bengaluru, Karnataka",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-24",
+      "tags": [
+        "Full Stack",
+        "JavaScript",
+        "React",
+        "Python",
+        "Django / FastAPI"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4504995395"
+    },
+    {
+      "title": "Java Full Stack Developer",
+      "company": "Persistent Systems",
+      "location": "Pune Division, Maharashtra",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-24",
+      "tags": [
+        "Full Stack",
+        "Java",
+        "Spring Boot"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4505210808"
+    },
+    {
+      "title": "Java Backend Developer - Spring Boot & Microservices",
+      "company": "Praxis Consultants",
+      "location": "Noida",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-24",
+      "tags": [
+        "Backend",
+        "Java",
+        "Spring Boot"
+      ],
+      "url": "https://www.naukri.com/job-listings-java-backend-developer-spring-boot-microservices-praxis-consutants-noida-4-to-9-years-241226501397"
+    },
+    {
+      "title": "Mega WalkIn Drive - PHP, Drupal with ReactJs",
+      "company": "HCLTech",
+      "location": "Noida, Uttar Pradesh",
+      "is_remote": true,
+      "source": "Linkedin",
+      "date_posted": "2026-12-24",
+      "tags": [
+        "Mobile",
+        "React",
+        "PHP / Laravel",
+        "Flutter"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4504219170"
+    },
+    {
+      "title": "QA Analyst",
+      "company": "Corpay",
+      "location": "Greater Chennai Area",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-24",
+      "tags": [
+        "QA / Testing"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4485789701"
+    },
+    {
+      "title": "Senior Software Quality Assurance Analyst (SAP Finance / CFIN)",
+      "company": "Wolters Kluwer",
+      "location": "Chennai, Tamil Nadu",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-24",
+      "tags": [
+        "QA / Testing"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4471399001"
     },
     {
       "title": "Lead Product Engineer",
@@ -5342,19 +5973,6 @@
         "React"
       ],
       "url": "https://www.naukri.com/job-listings-lead-full-stack-developer-react-js-node-js-linnk-outsource-solutions-kochi-7-to-12-years-261126016305"
-    },
-    {
-      "title": "Member Technical Staff II",
-      "company": "NIELSEN",
-      "location": "Bengaluru, Karnataka",
-      "is_remote": false,
-      "source": "Linkedin",
-      "date_posted": "2026-12-22",
-      "tags": [
-        "Python",
-        "Django / FastAPI"
-      ],
-      "url": "https://www.linkedin.com/jobs/view/4494835326"
     },
     {
       "title": "Python Full Stack Developer",
