@@ -1,8 +1,8 @@
 {
   "meta": {
-    "updated_at_ist": "29 Dec 2026, 07:21 PM IST",
+    "updated_at_ist": "30 Dec 2026, 02:25 AM IST",
     "schedule_note": "Updated 2 times daily at 11:00 AM and 7:00 PM IST.",
-    "total_jobs": 1126
+    "total_jobs": 1152
   },
   "jobs": [
     {
@@ -1508,6 +1508,377 @@
         "QA / Testing"
       ],
       "url": "https://www.naukri.com/job-listings-quality-assurance-and-automation-engineer-onzestt-services-kolkata-mumbai-hyderabad-pune-chennai-bengaluru-delhi-ncr-5-to-10-years-291226009030"
+    },
+    {
+      "title": "Web Developer",
+      "company": "Accenture in India",
+      "location": "Pune Division, Maharashtra",
+      "is_remote": true,
+      "source": "Linkedin",
+      "date_posted": "2026-12-29",
+      "tags": [
+        "Frontend",
+        "JavaScript",
+        "Vue.js",
+        "Angular"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4448330368"
+    },
+    {
+      "title": "Senior Application Software Engineer",
+      "company": "Oracle",
+      "location": "Ahmedabad, Gujarat",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-29",
+      "tags": [
+        "JavaScript",
+        "Node.js",
+        "React"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4497439088"
+    },
+    {
+      "title": "Principal Application Software Engineer",
+      "company": "Oracle",
+      "location": "Ahmedabad, Gujarat",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-29",
+      "tags": [
+        "Full Stack"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4497423819"
+    },
+    {
+      "title": "{  \"jobTitle\": \"sap btp fullstack\",  \"locationName\": \"remote\",  \"jobType\": \"CONTRACT\",  \"workplaceType\": \"remote\",  \"companyName\": \"singapore\"}",
+      "company": "Acura",
+      "location": "Ahmedabad, Gujarat",
+      "is_remote": true,
+      "source": "Linkedin",
+      "date_posted": "2026-12-29",
+      "tags": [
+        "Full Stack",
+        "JavaScript",
+        "Node.js",
+        "React"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4505099649"
+    },
+    {
+      "title": "Java Full Stack Developer- PAN INDIA (0-2 Years Exp)",
+      "company": "Infosys",
+      "location": "Ahmedabad, Kolkata, Pune",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-29",
+      "tags": [
+        "Full Stack",
+        "Java",
+        "PHP / Laravel"
+      ],
+      "url": "https://www.naukri.com/job-listings-java-full-stack-developer-pan-india-0-2-years-exp-infosys-kolkata-pune-ahmedabad-0-to-2-years-291226025040"
+    },
+    {
+      "title": "Senior QA Automation Engineer – Playwright & TypeScript",
+      "company": "Script Assist",
+      "location": "Ahmedabad, Gujarat",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-29",
+      "tags": [
+        "QA / Testing",
+        "JavaScript",
+        "TypeScript",
+        "Node.js",
+        "React"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4505302329"
+    },
+    {
+      "title": "MEAN Stack Developer",
+      "company": "LeadAngel",
+      "location": "Bhilai, Chhattisgarh",
+      "is_remote": true,
+      "source": "Linkedin",
+      "date_posted": "2026-12-29",
+      "tags": [
+        "Full Stack",
+        "Frontend",
+        "JavaScript",
+        "Vue.js",
+        "Angular"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4505324140"
+    },
+    {
+      "title": "Custom Software Engineer",
+      "company": "Accenture in India",
+      "location": "Bengaluru, Karnataka",
+      "is_remote": true,
+      "source": "Linkedin",
+      "date_posted": "2026-12-29",
+      "tags": [
+        "Frontend",
+        "JavaScript",
+        "Vue.js",
+        "Angular"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4507038151"
+    },
+    {
+      "title": "Senior Software Engineer",
+      "company": "GE HealthCare",
+      "location": "Bengaluru, Karnataka",
+      "is_remote": true,
+      "source": "Linkedin",
+      "date_posted": "2026-12-29",
+      "tags": [
+        "Frontend",
+        "JavaScript",
+        "Vue.js",
+        "Angular"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4484019971"
+    },
+    {
+      "title": "Full Stack Developer",
+      "company": "Gemba Concepts",
+      "location": "Bengaluru, Karnataka",
+      "is_remote": true,
+      "source": "Linkedin",
+      "date_posted": "2026-12-29",
+      "tags": [
+        "Full Stack",
+        "Frontend",
+        "JavaScript",
+        "Vue.js",
+        "Angular"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4505300300"
+    },
+    {
+      "title": "Hybrid Mobile App Developer – Angular | Ionic",
+      "company": "Eudemonic Technologies Private Limited",
+      "location": "Gurugram, Haryana",
+      "is_remote": true,
+      "source": "Linkedin",
+      "date_posted": "2026-12-29",
+      "tags": [
+        "Frontend",
+        "Mobile",
+        "JavaScript",
+        "Vue.js",
+        "Angular"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4504957975"
+    },
+    {
+      "title": "Full Stack Developer – Angular/.Net/Node",
+      "company": "Algoworks",
+      "location": "India",
+      "is_remote": true,
+      "source": "Linkedin",
+      "date_posted": "2026-12-29",
+      "tags": [
+        "Full Stack",
+        "Frontend",
+        "JavaScript",
+        "Vue.js",
+        "Angular",
+        ".NET / C#"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4505096249"
+    },
+    {
+      "title": "Sr. Python Developer (MCP Gateway)",
+      "company": "ApTask",
+      "location": "Bengaluru, Karnataka",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-29",
+      "tags": [
+        "Python",
+        "Django / FastAPI"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4505098342"
+    },
+    {
+      "title": "Application Developer-Open Source",
+      "company": "IBM",
+      "location": "Bengaluru, Karnataka",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-29",
+      "tags": [
+        "Python",
+        "Django / FastAPI"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4490451045"
+    },
+    {
+      "title": "Python Developer",
+      "company": "Northern Arc Capital",
+      "location": "Bengaluru, Karnataka",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-29",
+      "tags": [
+        "Python",
+        "Django / FastAPI"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4506226655"
+    },
+    {
+      "title": "Senior AI / Generative AI Engineer – Agentic AI & RAG",
+      "company": "Jobility",
+      "location": "Bengaluru, Delhi / NCR",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-29",
+      "tags": [
+        "Data & AI",
+        "Python",
+        "Django / FastAPI"
+      ],
+      "url": "https://www.naukri.com/job-listings-senior-ai-generative-ai-engineer-agentic-ai-rag-jobility-bengaluru-delhi-ncr-8-to-15-years-291226025643"
+    },
+    {
+      "title": "Python Fullstack Developer (1-2 yrs)-Pan India",
+      "company": "Infosys",
+      "location": "Bengaluru, Hyderabad, Pune",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-29",
+      "tags": [
+        "Full Stack",
+        "Python",
+        "Django / FastAPI"
+      ],
+      "url": "https://www.naukri.com/job-listings-python-fullstack-developer-1-2-yrs-pan-india-infosys-hyderabad-pune-bengaluru-1-to-2-years-291226025151"
+    },
+    {
+      "title": "Software Engineer (Full Stack – Angular/.NET/Azure)",
+      "company": "Dow",
+      "location": "Navi Mumbai, Maharashtra",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-29",
+      "tags": [
+        "Full Stack",
+        "JavaScript",
+        "Angular",
+        ".NET / C#",
+        "AWS / Docker"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4499845352"
+    },
+    {
+      "title": "Senior Principal Engineer (Dot net+Angular)",
+      "company": "Marsh",
+      "location": "Mumbai, Noida",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-29",
+      "tags": [
+        "JavaScript",
+        "Angular",
+        ".NET / C#"
+      ],
+      "url": "https://www.naukri.com/job-listings-senior-principal-engineer-dot-net-angular-marsh-noida-mumbai-7-to-11-years-291226025175"
+    },
+    {
+      "title": "Senior Software Engineer",
+      "company": "Microsoft",
+      "location": "Hyderabad, Telangana",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-29",
+      "tags": [
+        "Backend",
+        "Go / Golang"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4499888795"
+    },
+    {
+      "title": "Senior Software Engineer",
+      "company": "F5",
+      "location": "Hyderabad, Telangana",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-29",
+      "tags": [
+        "Backend",
+        "Go / Golang"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4483525637"
+    },
+    {
+      "title": "Flutter Mobile Developer (AI-Enabled & Team Lead)",
+      "company": "LoansJagat",
+      "location": "Noida, Uttar Pradesh",
+      "is_remote": true,
+      "source": "Linkedin",
+      "date_posted": "2026-12-29",
+      "tags": [
+        "Mobile",
+        "Data & AI",
+        "Flutter"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4506208818"
+    },
+    {
+      "title": "Application Developer Intern",
+      "company": "Jobs4PanIndia",
+      "location": "India",
+      "is_remote": true,
+      "source": "Linkedin",
+      "date_posted": "2026-12-29",
+      "tags": [
+        "Mobile",
+        "Flutter"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4505892276"
+    },
+    {
+      "title": "Sr Dev Ops Engineer, Index Operations",
+      "company": "LSEG",
+      "location": "Bengaluru, Karnataka",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-29",
+      "tags": [
+        "DevOps & Cloud",
+        "AWS / Docker"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4498452549"
+    },
+    {
+      "title": "Infrastructure Specialist-AWS DevOps",
+      "company": "IBM",
+      "location": "Bengaluru, Karnataka",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-29",
+      "tags": [
+        "DevOps & Cloud",
+        "AWS / Docker"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4505063157"
+    },
+    {
+      "title": "NBFC - Java fullstack developer",
+      "company": "Symphoni Hr",
+      "location": "Chennai, Mumbai, Bengaluru",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-29",
+      "tags": [
+        "Full Stack",
+        "QA / Testing",
+        "Java"
+      ],
+      "url": "https://www.naukri.com/job-listings-nbfc-java-fullstack-developer-symphoni-hr-mumbai-chennai-bengaluru-5-to-10-years-291226025545"
     },
     {
       "title": "Member Technical Staff II",
@@ -4012,6 +4383,21 @@
         "Flutter"
       ],
       "url": "https://www.linkedin.com/jobs/view/4506873497"
+    },
+    {
+      "title": "Senior React Native Developer",
+      "company": "CGI",
+      "location": "Hyderabad, Telangana",
+      "is_remote": true,
+      "source": "Linkedin",
+      "date_posted": "2026-12-28",
+      "tags": [
+        "Mobile",
+        "JavaScript",
+        "React",
+        "Flutter"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4506826333"
     },
     {
       "title": "Functional Consultant - Dynamics CRM - India",
@@ -12450,21 +12836,6 @@
         "Angular"
       ],
       "url": "https://www.linkedin.com/jobs/view/4504437134"
-    },
-    {
-      "title": "Web Developer",
-      "company": "Accenture in India",
-      "location": "Pune Division, Maharashtra",
-      "is_remote": true,
-      "source": "Linkedin",
-      "date_posted": "2026-12-22",
-      "tags": [
-        "Frontend",
-        "JavaScript",
-        "Vue.js",
-        "Angular"
-      ],
-      "url": "https://www.linkedin.com/jobs/view/4448330368"
     },
     {
       "title": "Software Engineer II - Front End",
