@@ -1,10 +1,1064 @@
 {
   "meta": {
-    "updated_at_ist": "30 Dec 2026, 02:25 AM IST",
+    "updated_at_ist": "30 Dec 2026, 06:33 PM IST",
     "schedule_note": "Updated 2 times daily at 11:00 AM and 7:00 PM IST.",
-    "total_jobs": 1152
+    "total_jobs": 1230
   },
   "jobs": [
+    {
+      "title": "Java Aws Developer",
+      "company": "Infosys",
+      "location": "Pune, Kolkata, Chennai",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "Java",
+        "Spring Boot",
+        "AWS / Docker"
+      ],
+      "url": "https://www.naukri.com/job-listings-java-aws-developer-infosys-kolkata-pune-chennai-6-to-11-years-251126030358"
+    },
+    {
+      "title": "Point of Sales System",
+      "company": "Infosys",
+      "location": "Mumbai (All Areas), Chennai, Bengaluru",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-30",
+      "tags": [
+        ".NET / C#"
+      ],
+      "url": "https://www.naukri.com/job-listings-point-of-sales-system-infosys-chennai-bengaluru-mumbai-all-areas-8-to-13-years-251126030249"
+    },
+    {
+      "title": "Python Fullstack Developer",
+      "company": "Infosys",
+      "location": "Ahmedabad, Hyderabad, Pune",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "Full Stack",
+        "Python",
+        "PHP / Laravel"
+      ],
+      "url": "https://www.naukri.com/job-listings-python-fullstack-developer-infosys-hyderabad-pune-ahmedabad-0-to-2-years-291226024140"
+    },
+    {
+      "title": "Python Fullstack Developer- PAN INDIA (0-2 Years)",
+      "company": "Infosys",
+      "location": "Bengaluru, Hyderabad, Chennai",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "Full Stack",
+        "Python",
+        "Django / FastAPI"
+      ],
+      "url": "https://www.naukri.com/job-listings-python-fullstack-developer-pan-india-0-2-years-infosys-hyderabad-chennai-bengaluru-0-to-2-years-291226023900"
+    },
+    {
+      "title": "Java Springboot Developer",
+      "company": "Infosys",
+      "location": "Pune, Kolkata, Bengaluru",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "Java",
+        "Spring Boot"
+      ],
+      "url": "https://www.naukri.com/job-listings-java-springboot-developer-infosys-kolkata-pune-bengaluru-3-to-8-years-081026049598"
+    },
+    {
+      "title": "Lead React.Js Developer with (Java+ Spring Boot+ React.Js)_ Exp: 9+",
+      "company": "Atyeti",
+      "location": "Hyderabad",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "JavaScript",
+        "Node.js",
+        "React",
+        "Java",
+        "Spring Boot"
+      ],
+      "url": "https://www.naukri.com/job-listings-lead-react-js-developer-with-java-spring-boot-react-js-exp-9-atyeti-hyderabad-8-to-13-years-221126002189"
+    },
+    {
+      "title": "Automation Test Engineer",
+      "company": "Infosys",
+      "location": "Mumbai (All Areas), Hyderabad, Bengaluru",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "QA / Testing",
+        ".NET / C#"
+      ],
+      "url": "https://www.naukri.com/job-listings-automation-test-engineer-infosys-hyderabad-bengaluru-mumbai-all-areas-3-to-8-years-141026037469"
+    },
+    {
+      "title": "Technical Manager Asset Integrity & Inspection | Oil & Gas",
+      "company": "Quest Global",
+      "location": "Chennai, Bengaluru, Vadodara",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "QA / Testing"
+      ],
+      "url": "https://www.naukri.com/job-listings-technical-manager-asset-integrity-inspection-oil-gas-quest-global-chennai-bengaluru-vadodara-9-to-14-years-221226028429"
+    },
+    {
+      "title": "Java Full Stack Developer- PAN INDIA (0-2 Years Exp)",
+      "company": "Infosys",
+      "location": "Ahmedabad, Kolkata, Pune",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "Full Stack",
+        "Java",
+        "PHP / Laravel"
+      ],
+      "url": "https://www.naukri.com/job-listings-java-full-stack-developer-pan-india-0-2-years-exp-infosys-kolkata-pune-ahmedabad-0-to-2-years-291226023606"
+    },
+    {
+      "title": "US Accountant with Microsoft Dynamics Great Plains Software-Remote Job",
+      "company": "Onesky Offshore",
+      "location": "India",
+      "is_remote": true,
+      "source": "Naukri",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "Full Stack"
+      ],
+      "url": "https://www.naukri.com/job-listings-us-accountant-with-microsoft-dynamics-great-plains-software-remote-onesky-offshore-ahmedabad-3-to-8-years-301226024051"
+    },
+    {
+      "title": "Corporate Trainer || Work From Home || Remote",
+      "company": "Talent Acquaintance",
+      "location": "Ahmedabad, Gandhinagar, Vadodara",
+      "is_remote": true,
+      "source": "Naukri",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "Full Stack"
+      ],
+      "url": "https://www.naukri.com/job-listings-corporate-trainer-work-from-home-remote-talent-acquaintance-gandhinagar-ahmedabad-vadodara-0-to-5-years-301226023525"
+    },
+    {
+      "title": "Dot Net Developer",
+      "company": "Xelentor Technologies",
+      "location": "Ahmedabad",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "PHP / Laravel"
+      ],
+      "url": "https://www.naukri.com/job-listings-dot-net-developer-xelentor-technologies-ahmedabad-1-to-3-years-301226021681"
+    },
+    {
+      "title": "Node Js Developer",
+      "company": "Onzestt Services",
+      "location": "Ahmedabad, Kolkata, Hyderabad, Pune, Chennai, Bengaluru, Delhi / NCR, Mumbai (All Areas)",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "JavaScript",
+        "PHP / Laravel"
+      ],
+      "url": "https://www.naukri.com/job-listings-node-js-developer-onzestt-services-kolkata-hyderabad-pune-ahmedabad-chennai-bengaluru-delhi-ncr-mumbai-all-areas-4-to-9-years-301226016888"
+    },
+    {
+      "title": "Java Full Stack Developer",
+      "company": "Onzestt Services",
+      "location": "Ahmedabad, Kolkata, Hyderabad, Pune, Chennai, Bengaluru, Delhi / NCR, Mumbai (All Areas)",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "Full Stack",
+        "Java",
+        "PHP / Laravel"
+      ],
+      "url": "https://www.naukri.com/job-listings-java-full-stack-developer-onzestt-services-kolkata-hyderabad-pune-ahmedabad-chennai-bengaluru-delhi-ncr-mumbai-all-areas-4-to-9-years-301226016591"
+    },
+    {
+      "title": "Senior Software Engineer (Video Streaming Engineer)",
+      "company": "Genea",
+      "location": "India",
+      "is_remote": true,
+      "source": "Naukri",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "Full Stack"
+      ],
+      "url": "https://www.naukri.com/job-listings-senior-software-engineer-video-streaming-engineer-genea-ahmedabad-4-to-8-years-301226011462"
+    },
+    {
+      "title": "React",
+      "company": "Broadsy Technologies Pvt. Ltd. | Odoo ERP, Web & Mobile Apps",
+      "location": "Ahmedabad, Gujarat",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "JavaScript",
+        "Node.js",
+        "React"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4506514423"
+    },
+    {
+      "title": "Full Stack Engineer",
+      "company": "Crest Data",
+      "location": "Ahmedabad, Gujarat",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "Full Stack",
+        "JavaScript",
+        "Node.js",
+        "React"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4507379205"
+    },
+    {
+      "title": "Principal Software Engineer",
+      "company": "ProductSquads",
+      "location": "Ahmedabad, Gujarat",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "JavaScript",
+        "Node.js",
+        "React"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4505361384"
+    },
+    {
+      "title": "Custom Software Engineer",
+      "company": "Accenture",
+      "location": "Chennai",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "JavaScript",
+        "Node.js",
+        "React"
+      ],
+      "url": "https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-chennai-7-to-12-years-301226919920"
+    },
+    {
+      "title": "Full Stack Developer (React.js & Node.js)",
+      "company": "Onzestt Services",
+      "location": "Bengaluru",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "Full Stack",
+        "JavaScript",
+        "Node.js",
+        "React"
+      ],
+      "url": "https://www.naukri.com/job-listings-full-stack-developer-react-js-node-js-onzestt-services-bengaluru-6-to-10-years-301226018612"
+    },
+    {
+      "title": "React Developer",
+      "company": "sa.global India",
+      "location": "Bengaluru",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "JavaScript",
+        "Node.js",
+        "React"
+      ],
+      "url": "https://www.naukri.com/job-listings-react-developer-sa-global-india-bengaluru-5-to-7-years-301226015643"
+    },
+    {
+      "title": "Full Stack Developer (React.js & Node.js)",
+      "company": "Onzestt Services",
+      "location": "Bengaluru",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "Full Stack",
+        "JavaScript",
+        "Node.js",
+        "React"
+      ],
+      "url": "https://www.naukri.com/job-listings-full-stack-developer-react-js-node-js-onzestt-services-bengaluru-6-to-11-years-301226012091"
+    },
+    {
+      "title": "React JS Developer",
+      "company": "Intact Green Services (india)",
+      "location": "India",
+      "is_remote": true,
+      "source": "Naukri",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "JavaScript",
+        "Node.js",
+        "React"
+      ],
+      "url": "https://www.naukri.com/job-listings-react-js-developer-intact-green-services-india-bengaluru-3-to-6-years-301226010447"
+    },
+    {
+      "title": "React JS Developer( Lead )",
+      "company": "Capgemini",
+      "location": "Mumbai",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "JavaScript",
+        "Node.js",
+        "React"
+      ],
+      "url": "https://www.naukri.com/job-listings-react-js-developer-lead-capgemini-mumbai-9-to-12-years-301226009575"
+    },
+    {
+      "title": "Senior Back End Developer (Python/Django)",
+      "company": "PrivateCircle",
+      "location": "Bengaluru, Karnataka",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "Backend",
+        "Python",
+        "Django / FastAPI"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4506503566"
+    },
+    {
+      "title": "Python + Django",
+      "company": "Infosys",
+      "location": "Bengaluru East, Karnataka",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "Python",
+        "Django / FastAPI"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4506509652"
+    },
+    {
+      "title": "Python Developer",
+      "company": "Talentmatics",
+      "location": "Bengaluru, Karnataka",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "Python",
+        "Django / FastAPI"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4506508677"
+    },
+    {
+      "title": "Python Developer with GenAI",
+      "company": "Artech",
+      "location": "Bangalore Urban, Karnataka",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "Data & AI",
+        "Python",
+        "Django / FastAPI"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4506513649"
+    },
+    {
+      "title": "Python Backend Engineer",
+      "company": "Paribus AI",
+      "location": "Bengaluru, Karnataka",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "Backend",
+        "Python",
+        "Django / FastAPI"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4506283569"
+    },
+    {
+      "title": "Agentic AI Engineer",
+      "company": "Infosys",
+      "location": "Bengaluru",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "Data & AI",
+        "Python",
+        "Django / FastAPI"
+      ],
+      "url": "https://www.naukri.com/job-listings-agentic-ai-engineer-infosys-limited-bengaluru-9-to-11-years-301226920989"
+    },
+    {
+      "title": "AI & Data Engineering | Full Stack AI | DevOps/MLOps | AI Validation",
+      "company": "Fourthsquare",
+      "location": "Bengaluru, Hyderabad",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "Full Stack",
+        "DevOps & Cloud",
+        "Data & AI",
+        "Python",
+        "Django / FastAPI"
+      ],
+      "url": "https://www.naukri.com/job-listings-ai-data-engineering-full-stack-ai-devops-mlops-ai-validation-fourthsquare-hyderabad-bengaluru-4-to-7-years-301226019148"
+    },
+    {
+      "title": "Senior Developer (Python & AI-Enabled SDLC)",
+      "company": "Comviva",
+      "location": "Bengaluru, Noida, Gurugram",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "Data & AI",
+        "Python",
+        "Django / FastAPI"
+      ],
+      "url": "https://www.naukri.com/job-listings-senior-developer-python-ai-enabled-sdlc-comviva-noida-gurugram-bengaluru-3-to-8-years-301226017402"
+    },
+    {
+      "title": "Python Software Developer",
+      "company": "Signitives It Solutions",
+      "location": "Bengaluru, Hyderabad, Chennai",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "Python",
+        "Django / FastAPI"
+      ],
+      "url": "https://www.naukri.com/job-listings-python-software-developer-signitives-it-solutions-hyderabad-chennai-bengaluru-5-to-10-years-301226017023"
+    },
+    {
+      "title": "AI Solutions Engineer",
+      "company": "Ehrs Hercolleagues",
+      "location": "Bengaluru",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "Data & AI",
+        "Python",
+        "Django / FastAPI"
+      ],
+      "url": "https://www.naukri.com/job-listings-ai-solutions-engineer-ehrs-hercolleagues-bengaluru-6-to-11-years-301226016353"
+    },
+    {
+      "title": "Full Stack Developer (AI Applications)",
+      "company": "Talentboon Consulting",
+      "location": "Bengaluru",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "Full Stack",
+        "Data & AI",
+        "Python",
+        "Django / FastAPI"
+      ],
+      "url": "https://www.naukri.com/job-listings-full-stack-developer-ai-applications-talentboon-consulting-bengaluru-5-to-10-years-301226015778"
+    },
+    {
+      "title": "Lead Backend Developer - Python",
+      "company": "Definitive Healthcare",
+      "location": "Bengaluru",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "Backend",
+        "Python",
+        "Django / FastAPI"
+      ],
+      "url": "https://www.naukri.com/job-listings-lead-backend-developer-python-definitive-healthcare-bengaluru-7-to-12-years-301226013682"
+    },
+    {
+      "title": "Fullstack Developer",
+      "company": "Karthika Consulting & Solutions",
+      "location": "India",
+      "is_remote": true,
+      "source": "Naukri",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "Full Stack",
+        "Python",
+        "Django / FastAPI"
+      ],
+      "url": "https://www.naukri.com/job-listings-fullstack-developer-karthika-consulting-solutions-bengaluru-1-to-3-years-301226013505"
+    },
+    {
+      "title": "AI Solutions Engineer",
+      "company": "Ehrs Hercolleagues",
+      "location": "Bengaluru",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "Data & AI",
+        "Python",
+        "Django / FastAPI"
+      ],
+      "url": "https://www.naukri.com/job-listings-ai-solutions-engineer-ehrs-hercolleagues-bengaluru-6-to-11-years-301226013252"
+    },
+    {
+      "title": "AI/ML Engineer(Agent+ RAG+ ML)_Immediate",
+      "company": "Kezan Consulting",
+      "location": "Bengaluru, Gurugram, Delhi / NCR",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "Data & AI",
+        "Python",
+        "Django / FastAPI"
+      ],
+      "url": "https://www.naukri.com/job-listings-ai-ml-engineer-agent-rag-ml-immediate-kezan-consulting-gurugram-bengaluru-delhi-ncr-5-to-10-years-301226012030"
+    },
+    {
+      "title": "Walk-in || Fullstack Python Developer",
+      "company": "Lancesoft",
+      "location": "Bengaluru",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "Full Stack",
+        "Python",
+        "Django / FastAPI"
+      ],
+      "url": "https://www.naukri.com/job-listings-fullstack-python-developer-lancesoft-bengaluru-5-to-8-years-301226008605"
+    },
+    {
+      "title": "Software Engineer",
+      "company": "Qualys",
+      "location": "Pune Division, Maharashtra",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "Java",
+        "Spring Boot"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4489741523"
+    },
+    {
+      "title": "Senior Backend Developer",
+      "company": "Applicantz",
+      "location": "Pune District, Maharashtra",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "Backend",
+        "Java",
+        "Spring Boot"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4507336999"
+    },
+    {
+      "title": "ASP .Net Developer",
+      "company": "HGS",
+      "location": "Mumbai, Maharashtra",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-30",
+      "tags": [
+        ".NET / C#"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4507344718"
+    },
+    {
+      "title": "Software Engineer - Java Development",
+      "company": "Euronet in Asia",
+      "location": "Thane, Maharashtra",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "Java",
+        ".NET / C#"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4500240043"
+    },
+    {
+      "title": ".net",
+      "company": "Quantasis",
+      "location": "Mumbai(Ghatkopar West)",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-30",
+      "tags": [
+        ".NET / C#"
+      ],
+      "url": "https://www.naukri.com/job-listings-net-quantasis-mumbai-3-to-4-years-301226020786"
+    },
+    {
+      "title": "Team Lead",
+      "company": "ACG",
+      "location": "Mumbai",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-30",
+      "tags": [
+        ".NET / C#"
+      ],
+      "url": "https://www.naukri.com/job-listings-team-lead-acg-mumbai-10-to-14-years-301226013554"
+    },
+    {
+      "title": "Senior Full stack Developer - Thane",
+      "company": "PES Hr Services",
+      "location": "Mumbai (All Areas)",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "Full Stack",
+        ".NET / C#"
+      ],
+      "url": "https://www.naukri.com/job-listings-senior-full-stack-developer-thane-pes-hr-services-mumbai-all-areas-7-to-12-years-091226031339"
+    },
+    {
+      "title": "Full stack Developer - Thane",
+      "company": "PES Hr Services",
+      "location": "Mumbai (All Areas)",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "Full Stack",
+        ".NET / C#"
+      ],
+      "url": "https://www.naukri.com/job-listings-full-stack-developer-thane-pes-hr-services-mumbai-all-areas-3-to-5-years-091226029835"
+    },
+    {
+      "title": "ERP Developer",
+      "company": "Greytrix",
+      "location": "Navi Mumbai, Nashik",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-30",
+      "tags": [
+        ".NET / C#"
+      ],
+      "url": "https://www.naukri.com/job-listings-erp-developer-greytrix-nashik-navi-mumbai-1-to-4-years-310726010660"
+    },
+    {
+      "title": "Dotnet Developer & (Infosys)- Pan India",
+      "company": "Infosys",
+      "location": "Mumbai (All Areas), Hyderabad, Pune",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-30",
+      "tags": [
+        ".NET / C#"
+      ],
+      "url": "https://www.naukri.com/job-listings-dotnet-developer-infosys-pan-india-infosys-hyderabad-pune-mumbai-all-areas-5-to-9-years-190126001473"
+    },
+    {
+      "title": "Java Developer Team Lead",
+      "company": "Onzestt Services",
+      "location": "Ahmedabad, Kolkata, Hyderabad, Pune, Chennai, Bengaluru, Delhi / NCR, Mumbai (All Areas)",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "Java",
+        "PHP / Laravel"
+      ],
+      "url": "https://www.naukri.com/job-listings-java-developer-team-lead-onzestt-services-kolkata-hyderabad-pune-ahmedabad-chennai-bengaluru-delhi-ncr-mumbai-all-areas-4-to-9-years-301226017011"
+    },
+    {
+      "title": "Senior Staff AI Infrastructure Engineer",
+      "company": "Teradata",
+      "location": "Hyderabad, Telangana",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "Backend",
+        "Data & AI",
+        "Go / Golang"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4506515744"
+    },
+    {
+      "title": "Senior Staff Engineer - AI",
+      "company": "Teradata",
+      "location": "Hyderabad, Telangana",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "Backend",
+        "Data & AI",
+        "Go / Golang"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4506529312"
+    },
+    {
+      "title": "Software Engineering LMTS - Backend Distributed Systems",
+      "company": "Salesforce",
+      "location": "Hyderabad, Telangana",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "Backend",
+        "Go / Golang"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4480975904"
+    },
+    {
+      "title": "EverestDX - Senior Apigee Engineer",
+      "company": "EverestDX Inc",
+      "location": "Hyderabad, Telangana",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "Backend",
+        "Go / Golang"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4507335046"
+    },
+    {
+      "title": "Senior API Engineer",
+      "company": "Sriven Systems Inc.",
+      "location": "Hyderabad, Telangana",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "Backend",
+        "Go / Golang"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4507361675"
+    },
+    {
+      "title": "Software Engineer - App Developer",
+      "company": "CotoPay",
+      "location": "Delhi",
+      "is_remote": true,
+      "source": "Linkedin",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "Mobile",
+        "Flutter"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4506510988"
+    },
+    {
+      "title": "Senior Lead Mobility Engineer",
+      "company": "ASSA ABLOY Group",
+      "location": "Chennai, Tamil Nadu",
+      "is_remote": true,
+      "source": "Linkedin",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "Mobile",
+        "Flutter"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4497950887"
+    },
+    {
+      "title": "Intermediate Application Developer - Mobile Developer",
+      "company": "UPS",
+      "location": "Chennai, Tamil Nadu",
+      "is_remote": true,
+      "source": "Linkedin",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "Mobile",
+        "Flutter"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4406203058"
+    },
+    {
+      "title": "Mobile Engineer 2 - Android",
+      "company": "Chegg India",
+      "location": "Delhi, Delhi",
+      "is_remote": true,
+      "source": "Linkedin",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "Mobile",
+        "Flutter"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4499327933"
+    },
+    {
+      "title": "Senior system engineer",
+      "company": "Infosys",
+      "location": "Pune Division, Maharashtra",
+      "is_remote": true,
+      "source": "Linkedin",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "Mobile",
+        "Flutter"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4474652637"
+    },
+    {
+      "title": "Urgent Opening- Principal Engineer- AI",
+      "company": "Bajaj Capital Ltd",
+      "location": "Gurugram, Haryana",
+      "is_remote": true,
+      "source": "Linkedin",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "Mobile",
+        "Data & AI",
+        "Flutter"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4505355407"
+    },
+    {
+      "title": "Aws Devops Engineer-5-9 years",
+      "company": "Infosys",
+      "location": "Bengaluru, Hyderabad, Chennai",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "DevOps & Cloud",
+        "AWS / Docker"
+      ],
+      "url": "https://www.naukri.com/job-listings-aws-devops-engineer-5-9-years-infosys-hyderabad-chennai-bengaluru-5-to-9-years-301226022059"
+    },
+    {
+      "title": "Amazon Connect Engineer",
+      "company": "Infosys",
+      "location": "Bengaluru, Pune, Chennai",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "DevOps & Cloud",
+        "AWS / Docker"
+      ],
+      "url": "https://www.naukri.com/job-listings-amazon-connect-engineer-infosys-pune-chennai-bengaluru-8-to-13-years-091126006517"
+    },
+    {
+      "title": "Observability Engineer",
+      "company": "Orangepeople",
+      "location": "Bengaluru",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "DevOps & Cloud",
+        "AWS / Docker"
+      ],
+      "url": "https://www.naukri.com/job-listings-observability-engineer-orangepeople-bengaluru-8-to-13-years-301126022949"
+    },
+    {
+      "title": "Senior AI Automation Engineer",
+      "company": "Mad Men Marketing India",
+      "location": "Delhi",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "Data & AI"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4507371159"
+    },
+    {
+      "title": "AI & Automation Internship in Delhi",
+      "company": "Advit Ventures",
+      "location": "Delhi",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "Data & AI"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4507329172"
+    },
+    {
+      "title": "Robotics Expert",
+      "company": "Turing",
+      "location": "Delhi",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "Data & AI"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4506294039"
+    },
+    {
+      "title": "Quantitative Finance & Trading Systems Expert",
+      "company": "Turing",
+      "location": "Delhi",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "Data & AI"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4506279949"
+    },
+    {
+      "title": "Data Scientist-Artificial Intelligence",
+      "company": "IBM",
+      "location": "Gurugram",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "Data & AI"
+      ],
+      "url": "https://www.naukri.com/job-listings-data-scientist-artificial-intelligence-ibm-india-pvt-limited-gurugram-8-to-13-years-301226920349"
+    },
+    {
+      "title": "AI Engineer",
+      "company": "Adactin Group",
+      "location": "New Delhi",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "Data & AI"
+      ],
+      "url": "https://www.naukri.com/job-listings-ai-engineer-adactin-group-new-delhi-1-to-5-years-301226502939"
+    },
+    {
+      "title": "Sr AI Developer",
+      "company": "Jigya Software Services",
+      "location": "Gurugram",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "Data & AI"
+      ],
+      "url": "https://www.naukri.com/job-listings-sr-ai-developer-jigya-software-services-p-ltd-gurugram-3-to-7-years-301226500360"
+    },
+    {
+      "title": "Intermediate Application Software Quality Engineer",
+      "company": "UPS",
+      "location": "Chennai, Tamil Nadu",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "QA / Testing"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4394417488"
+    },
+    {
+      "title": "Automation Tester for BNPPF Offshore Bench",
+      "company": "Expleo Group",
+      "location": "Chennai, Tamil Nadu",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "QA / Testing"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4505349673"
+    },
+    {
+      "title": "Software Test Engineer",
+      "company": "NielsenIQ",
+      "location": "Chennai, Tamil Nadu",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "QA / Testing"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4506520652"
+    },
+    {
+      "title": "Software Test Engineer",
+      "company": "Scoutit",
+      "location": "Chennai, Tamil Nadu",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "QA / Testing"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4506298998"
+    },
+    {
+      "title": "QA Automation Testing Engineer",
+      "company": "Claritytts",
+      "location": "Chennai",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "QA / Testing"
+      ],
+      "url": "https://www.naukri.com/job-listings-qa-automation-testing-engineer-claritytts-chennai-6-to-10-years-301226014637"
+    },
+    {
+      "title": "Senior Quality Assurance Automation Engineer",
+      "company": "Cognizant",
+      "location": "Chennai",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "QA / Testing"
+      ],
+      "url": "https://www.naukri.com/job-listings-senior-quality-assurance-automation-engineer-cognizant-chennai-4-to-9-years-301226014125"
+    },
+    {
+      "title": "QA Automation Engineer / SDET | Selenium | Playwright | API Testing",
+      "company": "Mastech",
+      "location": "Chennai, Bengaluru",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "QA / Testing"
+      ],
+      "url": "https://www.naukri.com/job-listings-qa-automation-engineer-sdet-selenium-playwright-api-testing-mastech-chennai-bengaluru-4-to-9-years-301226014104"
+    },
+    {
+      "title": "Detailing Engineer-Senior",
+      "company": "Pennar Industries",
+      "location": "Chennai",
+      "is_remote": false,
+      "source": "Naukri",
+      "date_posted": "2026-12-30",
+      "tags": [
+        "QA / Testing"
+      ],
+      "url": "https://www.naukri.com/job-listings-detailing-engineer-senior-pennar-industries-chennai-2-to-7-years-301226009542"
+    },
     {
       "title": "Java Spring Boot Developer",
       "company": "Infosys",
@@ -108,32 +1162,6 @@
       "url": "https://www.naukri.com/job-listings-devops-engineer-infosys-hyderabad-chennai-bengaluru-5-to-10-years-141226021487"
     },
     {
-      "title": "Java Aws Developer",
-      "company": "Infosys",
-      "location": "Pune, Kolkata, Chennai",
-      "is_remote": false,
-      "source": "Naukri",
-      "date_posted": "2026-12-29",
-      "tags": [
-        "Java",
-        "Spring Boot",
-        "AWS / Docker"
-      ],
-      "url": "https://www.naukri.com/job-listings-java-aws-developer-infosys-kolkata-pune-chennai-6-to-11-years-251126030358"
-    },
-    {
-      "title": "Point of Sales System",
-      "company": "Infosys",
-      "location": "Mumbai (All Areas), Chennai, Bengaluru",
-      "is_remote": false,
-      "source": "Naukri",
-      "date_posted": "2026-12-29",
-      "tags": [
-        ".NET / C#"
-      ],
-      "url": "https://www.naukri.com/job-listings-point-of-sales-system-infosys-chennai-bengaluru-mumbai-all-areas-8-to-13-years-251126030249"
-    },
-    {
       "title": "GenAI RAG Engineer",
       "company": "Infosys",
       "location": "Delhi / NCR, Pune, Mumbai (All Areas)",
@@ -180,20 +1208,6 @@
         "Full Stack"
       ],
       "url": "https://www.linkedin.com/jobs/view/4507011435"
-    },
-    {
-      "title": "Python Fullstack Developer",
-      "company": "Infosys",
-      "location": "Ahmedabad, Hyderabad, Pune",
-      "is_remote": false,
-      "source": "Naukri",
-      "date_posted": "2026-12-29",
-      "tags": [
-        "Full Stack",
-        "Python",
-        "PHP / Laravel"
-      ],
-      "url": "https://www.naukri.com/job-listings-python-fullstack-developer-infosys-hyderabad-pune-ahmedabad-0-to-2-years-291226024140"
     },
     {
       "title": "Java Full Stack Developer- PAN INDIA (0-2 Years Exp)",
@@ -578,20 +1592,6 @@
       "url": "https://www.naukri.com/job-listings-python-fullstack-developer-with-gen-ai-advent-talent-solutions-bengaluru-5-to-8-years-291226024071"
     },
     {
-      "title": "Python Fullstack Developer- PAN INDIA (0-2 Years)",
-      "company": "Infosys",
-      "location": "Bengaluru, Hyderabad, Chennai",
-      "is_remote": false,
-      "source": "Naukri",
-      "date_posted": "2026-12-29",
-      "tags": [
-        "Full Stack",
-        "Python",
-        "Django / FastAPI"
-      ],
-      "url": "https://www.naukri.com/job-listings-python-fullstack-developer-pan-india-0-2-years-infosys-hyderabad-chennai-bengaluru-0-to-2-years-291226023900"
-    },
-    {
       "title": "Senior AI Engineer",
       "company": "Symphoni Hr",
       "location": "Bengaluru, Pune, Mumbai (All Areas)",
@@ -756,19 +1756,6 @@
         "SQL / Databases"
       ],
       "url": "https://www.linkedin.com/jobs/view/4505878538"
-    },
-    {
-      "title": "Java Springboot Developer",
-      "company": "Infosys",
-      "location": "Pune, Kolkata, Bengaluru",
-      "is_remote": false,
-      "source": "Naukri",
-      "date_posted": "2026-12-29",
-      "tags": [
-        "Java",
-        "Spring Boot"
-      ],
-      "url": "https://www.naukri.com/job-listings-java-springboot-developer-infosys-kolkata-pune-bengaluru-3-to-8-years-081026049598"
     },
     {
       "title": "Senior .net fullstack developer",
@@ -1879,6 +2866,79 @@
         "Java"
       ],
       "url": "https://www.naukri.com/job-listings-nbfc-java-fullstack-developer-symphoni-hr-mumbai-chennai-bengaluru-5-to-10-years-291226025545"
+    },
+    {
+      "title": "Industry Consulting X9",
+      "company": "NTT DATA North America",
+      "location": "Pune Division, Maharashtra",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-29",
+      "tags": [
+        "Java",
+        "Spring Boot"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4507058577"
+    },
+    {
+      "title": "Dotnet Technical Lead - Global Banking IT",
+      "company": "BNP Paribas",
+      "location": "Mumbai, Maharashtra",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-29",
+      "tags": [
+        ".NET / C#"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4507031155"
+    },
+    {
+      "title": "Senior AI Engineer - Remote Work",
+      "company": "BairesDev",
+      "location": "New Delhi, Delhi",
+      "is_remote": true,
+      "source": "Linkedin",
+      "date_posted": "2026-12-29",
+      "tags": [
+        "Data & AI"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4506223933"
+    },
+    {
+      "title": "Field Application Engineer",
+      "company": "Arrow Electronics",
+      "location": "Delhi, Delhi",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-29",
+      "tags": [
+        "Data & AI"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4489742535"
+    },
+    {
+      "title": "Test Automation Engineer",
+      "company": "Accenture in India",
+      "location": "Chennai, Tamil Nadu",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-29",
+      "tags": [
+        "QA / Testing"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4507309435"
+    },
+    {
+      "title": "BCM- Murex Testing-Senior-GDSF02",
+      "company": "EY",
+      "location": "Chennai, Tamil Nadu",
+      "is_remote": false,
+      "source": "Linkedin",
+      "date_posted": "2026-12-29",
+      "tags": [
+        "QA / Testing"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4499839813"
     },
     {
       "title": "Member Technical Staff II",
@@ -3644,7 +4704,9 @@
       "source": "Linkedin",
       "date_posted": "2026-12-28",
       "tags": [
-        "PHP / Laravel"
+        "JavaScript",
+        "Node.js",
+        "React"
       ],
       "url": "https://www.linkedin.com/jobs/view/4490637650"
     },
@@ -3656,7 +4718,9 @@
       "source": "Linkedin",
       "date_posted": "2026-12-28",
       "tags": [
-        "PHP / Laravel"
+        "JavaScript",
+        "Node.js",
+        "React"
       ],
       "url": "https://www.linkedin.com/jobs/view/4489757515"
     },
@@ -5758,22 +6822,6 @@
       "url": "https://www.linkedin.com/jobs/view/4504272090"
     },
     {
-      "title": "Lead React.Js Developer with (Java+ Spring Boot+ React.Js)_ Exp: 9+",
-      "company": "Atyeti",
-      "location": "Hyderabad",
-      "is_remote": false,
-      "source": "Naukri",
-      "date_posted": "2026-12-26",
-      "tags": [
-        "JavaScript",
-        "Node.js",
-        "React",
-        "Java",
-        "Spring Boot"
-      ],
-      "url": "https://www.naukri.com/job-listings-lead-react-js-developer-with-java-spring-boot-react-js-exp-9-atyeti-hyderabad-8-to-13-years-221126002189"
-    },
-    {
       "title": "Software Engineer",
       "company": "Valuelabs",
       "location": "Dubai",
@@ -6743,19 +7791,6 @@
         ".NET / C#"
       ],
       "url": "https://www.naukri.com/job-listings-automation-test-engineer-infosys-hyderabad-bengaluru-mumbai-all-areas-3-to-8-years-230926037001"
-    },
-    {
-      "title": "Automation Test Engineer",
-      "company": "Infosys",
-      "location": "Mumbai (All Areas), Hyderabad, Bengaluru",
-      "is_remote": false,
-      "source": "Naukri",
-      "date_posted": "2026-12-25",
-      "tags": [
-        "QA / Testing",
-        ".NET / C#"
-      ],
-      "url": "https://www.naukri.com/job-listings-automation-test-engineer-infosys-hyderabad-bengaluru-mumbai-all-areas-3-to-8-years-141026037469"
     },
     {
       "title": "Snowflake Engineer",
@@ -12729,18 +13764,6 @@
         "QA / Testing"
       ],
       "url": "https://www.naukri.com/job-listings-sr-project-engineer-fire-protection-mnc-chennai-tada-essobigi-engineers-tada-chennai-3-to-8-years-221226029954"
-    },
-    {
-      "title": "Technical Manager Asset Integrity & Inspection | Oil & Gas",
-      "company": "Quest Global",
-      "location": "Chennai, Bengaluru, Vadodara",
-      "is_remote": false,
-      "source": "Naukri",
-      "date_posted": "2026-12-22",
-      "tags": [
-        "QA / Testing"
-      ],
-      "url": "https://www.naukri.com/job-listings-technical-manager-asset-integrity-inspection-oil-gas-quest-global-chennai-bengaluru-vadodara-9-to-14-years-221226028429"
     },
     {
       "title": "Sales Engineer/Senior Sales Engineer",
